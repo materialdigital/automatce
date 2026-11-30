@@ -13711,6 +13711,10 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/BFO_0000202"
     }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010098",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020415"
+    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010100",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020353"
@@ -13886,6 +13890,10 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010162",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000835"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010163",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020415"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010164",
       "pred" : "is_a",
@@ -14066,6 +14074,18 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010225",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010226",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020415"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010227",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020415"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010228",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020415"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010229",
       "pred" : "is_a",
@@ -14254,6 +14274,10 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010293",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000010"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010294",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020415"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010296",
       "pred" : "is_a",

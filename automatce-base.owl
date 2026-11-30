@@ -1604,6 +1604,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010098 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010098">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
         <rdfs:label xml:lang="en">year of construction</rdfs:label>
         <skos:altLabel xml:lang="en">year of construction (Baujahr)</skos:altLabel>
         <skos:definition xml:lang="en">A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured.</skos:definition>
@@ -2137,6 +2138,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010163 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010163">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
         <rdfs:label xml:lang="en">production date</rdfs:label>
         <skos:altLabel xml:lang="en">date of production</skos:altLabel>
         <skos:definition xml:lang="en">A date value specification that records when a vehicle, component, product, or material batch was produced.</skos:definition>
@@ -2673,6 +2675,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010226 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010226">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">measurement timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the time at which a measurement was made.</skos:definition>
@@ -2684,6 +2687,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010227 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010227">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">start timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the start time of a process step.</skos:definition>
@@ -2695,6 +2699,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010228 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010228">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">end timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the end time of a process step.</skos:definition>
@@ -3261,6 +3266,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010294 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010294">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">calibration time</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records when a simulation card or material model was calibrated.</skos:definition>
@@ -4195,6 +4201,12 @@
     <!-- https://w3id.org/pmd/co/PMD_0020353 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020353"/>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0020415 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020415"/>
     
 
 

@@ -1191,6 +1191,7 @@ skos:ConceptScheme rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010098
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010098> rdf:type owl:Class ;
+                                                   rdfs:subClassOf co:PMD_0020415 ;
                                                    rdfs:label "year of construction"@en ;
                                                    skos:altLabel "year of construction (Baujahr)"@en ;
                                                    skos:definition "A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured."@en ;
@@ -1587,6 +1588,7 @@ skos:ConceptScheme rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010163
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010163> rdf:type owl:Class ;
+                                                   rdfs:subClassOf co:PMD_0020415 ;
                                                    rdfs:label "production date"@en ;
                                                    skos:altLabel "date of production"@en ;
                                                    skos:definition "A date value specification that records when a vehicle, component, product, or material batch was produced."@en ;
@@ -1985,6 +1987,7 @@ skos:ConceptScheme rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010226
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010226> rdf:type owl:Class ;
+                                                   rdfs:subClassOf co:PMD_0020415 ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "measurement timestamp"@en ;
                                                    skos:definition "A date value specification that records the time at which a measurement was made."@en ;
@@ -1993,6 +1996,7 @@ skos:ConceptScheme rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010227
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010227> rdf:type owl:Class ;
+                                                   rdfs:subClassOf co:PMD_0020415 ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "start timestamp"@en ;
                                                    skos:definition "A date value specification that records the start time of a process step."@en ;
@@ -2001,6 +2005,7 @@ skos:ConceptScheme rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010228
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010228> rdf:type owl:Class ;
+                                                   rdfs:subClassOf co:PMD_0020415 ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "end timestamp"@en ;
                                                    skos:definition "A date value specification that records the end time of a process step."@en ;
@@ -2423,6 +2428,7 @@ skos:ConceptScheme rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010294
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010294> rdf:type owl:Class ;
+                                                   rdfs:subClassOf co:PMD_0020415 ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "calibration time"@en ;
                                                    skos:definition "A date value specification that records when a simulation card or material model was calibrated."@en ;
@@ -3104,6 +3110,10 @@ co:PMD_0020150 rdf:type owl:Class .
 
 ###  https://w3id.org/pmd/co/PMD_0020353
 co:PMD_0020353 rdf:type owl:Class .
+
+
+###  https://w3id.org/pmd/co/PMD_0020415
+co:PMD_0020415 rdf:type owl:Class .
 
 
 ###  https://w3id.org/pmd/co/PMD_0025001
