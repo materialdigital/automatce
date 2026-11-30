@@ -3031,6 +3031,7 @@ _:genid173 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/pmd/automatce/AUTOMATCE_0010098
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010098> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010098> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020415> .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010098> <http://www.w3.org/2000/01/rdf-schema#label> "year of construction"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010098> <http://www.w3.org/2004/02/skos/core#altLabel> "year of construction (Baujahr)"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010098> <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured."@en .
@@ -3387,6 +3388,7 @@ _:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/pmd/automatce/AUTOMATCE_0010163
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010163> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010163> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020415> .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010163> <http://www.w3.org/2000/01/rdf-schema#label> "production date"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010163> <http://www.w3.org/2004/02/skos/core#altLabel> "date of production"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010163> <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records when a vehicle, component, product, or material batch was produced."@en .
@@ -3739,6 +3741,7 @@ _:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/pmd/automatce/AUTOMATCE_0010226
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010226> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010226> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020415> .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010226> <http://www.w3.org/2000/01/rdf-schema#comment> "Expected value datatype: xsd:dateTime; expected unit: not specified."@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010226> <http://www.w3.org/2000/01/rdf-schema#label> "measurement timestamp"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010226> <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the time at which a measurement was made."@en .
@@ -3746,6 +3749,7 @@ _:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/pmd/automatce/AUTOMATCE_0010227
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010227> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010227> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020415> .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010227> <http://www.w3.org/2000/01/rdf-schema#comment> "Expected value datatype: xsd:dateTime; expected unit: not specified."@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010227> <http://www.w3.org/2000/01/rdf-schema#label> "start timestamp"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010227> <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the start time of a process step."@en .
@@ -3753,6 +3757,7 @@ _:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/pmd/automatce/AUTOMATCE_0010228
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010228> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010228> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020415> .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010228> <http://www.w3.org/2000/01/rdf-schema#comment> "Expected value datatype: xsd:dateTime; expected unit: not specified."@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010228> <http://www.w3.org/2000/01/rdf-schema#label> "end timestamp"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010228> <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the end time of a process step."@en .
@@ -4127,6 +4132,7 @@ _:genid178 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 # 
 # https://w3id.org/pmd/automatce/AUTOMATCE_0010294
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010294> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010294> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0020415> .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010294> <http://www.w3.org/2000/01/rdf-schema#comment> "Expected value datatype: xsd:dateTime; expected unit: not specified."@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010294> <http://www.w3.org/2000/01/rdf-schema#label> "calibration time"@en .
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010294> <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records when a simulation card or material model was calibrated."@en .

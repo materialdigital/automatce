@@ -3249,6 +3249,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010098
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010098> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020415> ;
                                                    rdfs:label "year of construction"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#altLabel> "year of construction (Baujahr)"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured."@en ;
@@ -3645,6 +3646,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010163
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010163> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020415> ;
                                                    rdfs:label "production date"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#altLabel> "date of production"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records when a vehicle, component, product, or material batch was produced."@en ;
@@ -4043,6 +4045,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010226
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010226> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020415> ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "measurement timestamp"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the time at which a measurement was made."@en ;
@@ -4051,6 +4054,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010227
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010227> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020415> ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "start timestamp"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the start time of a process step."@en ;
@@ -4059,6 +4063,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010228
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010228> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020415> ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "end timestamp"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records the end time of a process step."@en ;
@@ -4481,6 +4486,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
 ###  https://w3id.org/pmd/automatce/AUTOMATCE_0010294
 <https://w3id.org/pmd/automatce/AUTOMATCE_0010294> rdf:type owl:Class ;
+                                                   rdfs:subClassOf <https://w3id.org/pmd/co/PMD_0020415> ;
                                                    rdfs:comment "Expected value datatype: xsd:dateTime; expected unit: not specified."@en ;
                                                    rdfs:label "calibration time"@en ;
                                                    <http://www.w3.org/2004/02/skos/core#definition> "A date value specification that records when a simulation card or material model was calibrated."@en ;
