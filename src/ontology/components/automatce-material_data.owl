@@ -59,6 +59,9 @@ AnnotationProperty: skos:topConceptOf
 Datatype: rdf:PlainLiteral
 
     
+ObjectProperty: obo:BFO_0000196
+
+    
 ObjectProperty: obo:IAO_0000136
 
     
@@ -82,6 +85,10 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000004>
         skos:definition "A natural organic material used as a colorant in a polymer, coating, or other material system."@en,
         skos:example "Azo dyes used in interior textile coloring."@en
     
+    EquivalentTo: 
+        pmd:PMD_0000868
+         and (obo:BFO_0000196 some <https://w3id.org/pmd/automatce/AUTOMATCE_0000006>)
+    
     SubClassOf: 
         pmd:PMD_0000868
     
@@ -96,6 +103,10 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000005>
         rdfs:label "inorganic colorant"@en,
         skos:definition "An engineered material used as an inorganic colorant in a polymer, coating, or other material system."@en,
         skos:example "Titanium dioxide (white) used in car paints."@en
+    
+    EquivalentTo: 
+        pmd:PMD_0000002
+         and (obo:BFO_0000196 some <https://w3id.org/pmd/automatce/AUTOMATCE_0000006>)
     
     SubClassOf: 
         pmd:PMD_0000002
@@ -126,7 +137,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000008>
         skos:example "The 'Piano Black' finish on a B-pillar trim."@en
     
     SubClassOf: 
-        pmd:PMD_0020131
+        pmd:PMD_0020353
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000009>
@@ -221,32 +232,6 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000015>
         pmd:PMD_0020104
     
     
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000023>
-
-    Annotations: 
-        rdfs:comment "Expected value datatype: xsd:float; expected unit: Pa.s."@en,
-        rdfs:comment "Used in injection molding simulations to predict mold filling."@en,
-        rdfs:label "viscosity"@en,
-        skos:definition "An intensive quality that quantifies a fluid material's resistance to flow."@en,
-        skos:example "The melt viscosity of polypropylene at 230 degC."@en
-    
-    SubClassOf: 
-        pmd:PMD_0020131
-    
-    
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000025>
-
-    Annotations: 
-        rdfs:comment "Expected value datatype: xsd:float; expected unit: Pa.s."@en,
-        rdfs:comment "Polymers are non-Newtonian; their shear viscosity decreases as shear rate increases (shear thinning)."@en,
-        rdfs:label "shear viscosity"@en,
-        skos:definition "A viscosity that quantifies resistance to flow under shear deformation."@en,
-        skos:example "Viscosity curve data required for Moldflow simulation."@en
-    
-    SubClassOf: 
-        <https://w3id.org/pmd/automatce/AUTOMATCE_0000023>
-    
-    
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000026>
 
     Annotations: 
@@ -273,33 +258,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000027>
         pmd:PMD_0050117 "CLTE"
     
     SubClassOf: 
-        pmd:PMD_0000981
-    
-    
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000028>
-
-    Annotations: 
-        rdfs:comment "Expected value datatype: xsd:float; expected unit: J kg^-1 K^-1."@en,
-        rdfs:comment "Used to calculate cooling times in injection molding."@en,
-        rdfs:label "specific heat capacity"@en,
-        skos:definition "A heat capacity that quantifies heat required to raise the temperature of unit mass of a substance by one temperature unit."@en,
-        skos:example "A specific heat capacity of 1700 J kg^-1 K^-1 for polypropylene."@en,
-        pmd:PMD_0050117 "Cp"
-    
-    SubClassOf: 
-        pmd:PMD_0000777
-    
-    
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0000032>
-
-    Annotations: 
-        rdfs:comment "Relevant for polyamides because moisture uptake changes mechanical properties."@en,
-        rdfs:label "humidity"@en,
-        skos:definition "An intensive quality that quantifies water vapor content in air surrounding a material."@en,
-        skos:example "50% Relative Humidity (standard conditioning atmosphere)."@en
-    
-    SubClassOf: 
-        pmd:PMD_0020131
+        <https://w3id.org/pmd/automatce/AUTOMATCE_0010344>
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010000>
@@ -322,6 +281,10 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010001>
         skos:definition "An engineered material intentionally incorporated in a base material in a comparatively small amount to modify processing behavior, performance properties, appearance, or cost."@en,
         skos:example "A UV stabilizer added to an exterior polymer trim material."@en
     
+    EquivalentTo: 
+        pmd:PMD_0000002
+         and (obo:BFO_0000196 some <https://w3id.org/pmd/automatce/AUTOMATCE_0000003>)
+    
     SubClassOf: 
         pmd:PMD_0000002
     
@@ -333,6 +296,10 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010002>
         rdfs:label "matrix"@en,
         skos:definition "An engineered material that forms the continuous phase of a composite material and binds or embeds reinforcement, filler, or dispersed material constituents."@en,
         skos:example "The PA66 phase in a PA66-GF25 composite."@en
+    
+    EquivalentTo: 
+        pmd:PMD_0000002
+         and (obo:BFO_0000196 some pmd:PMD_0000845)
     
     SubClassOf: 
         pmd:PMD_0000002
@@ -395,7 +362,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010100>
         skos:example "A conditioning atmosphere with specified temperature and relative humidity."@en
     
     SubClassOf: 
-        obo:BFO_0000019
+        pmd:PMD_0020353
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010101>
@@ -406,6 +373,10 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010101>
         skos:altLabel "fillers"@en,
         skos:definition "An engineered material incorporated in another material to occupy volume, modify properties, reduce cost, or contribute reinforcement in a composite or compound."@en,
         skos:example "Glass fibers or mineral particles added to a polymer compound."@en
+    
+    EquivalentTo: 
+        pmd:PMD_0000002
+         and (obo:BFO_0000196 some pmd:PMD_0020001)
     
     SubClassOf: 
         pmd:PMD_0000002
@@ -525,7 +496,6 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010111>
 
     Annotations: 
         rdfs:label "thermal simulation"@en,
-        skos:altLabel "thermal expansion coefficient entity"@en,
         skos:definition "A simulation process that represents heat transfer, temperature distribution, or thermally induced material behavior."@en,
         skos:example "A cooling simulation for an injection molded component."@en
     
@@ -566,7 +536,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010114>
         skos:example "Normal strain predicted perpendicular to fiber orientation in a quasistatic simulation."@en
     
     SubClassOf: 
-        pmd:PMD_0000848
+        pmd:PMD_0080029
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010115>
@@ -578,7 +548,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010115>
         skos:example "Strain predicted parallel to fiber orientation in a quasistatic simulation."@en
     
     SubClassOf: 
-        pmd:PMD_0000848
+        pmd:PMD_0080029
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010116>
@@ -624,7 +594,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010119>
         skos:example "The percentage of in-process regrind returned to an injection molding feedstock."@en
     
     SubClassOf: 
-        pmd:PMD_0020102
+        <https://w3id.org/pmd/automatce/AUTOMATCE_0010123>
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010120>
@@ -647,7 +617,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010121>
         skos:example "The share of molding scrap reused before the product reached a consumer."@en
     
     SubClassOf: 
-        pmd:PMD_0020102
+        <https://w3id.org/pmd/automatce/AUTOMATCE_0010123>
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010122>
@@ -659,7 +629,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010122>
         skos:example "The share of polypropylene recovered from end-of-life vehicle parts."@en
     
     SubClassOf: 
-        pmd:PMD_0020102
+        <https://w3id.org/pmd/automatce/AUTOMATCE_0010123>
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010123>
@@ -695,7 +665,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010125>
         skos:example "The fraction of recycled polymer sourced from end-of-life vehicle components."@en
     
     SubClassOf: 
-        pmd:PMD_0020102
+        <https://w3id.org/pmd/automatce/AUTOMATCE_0010123>
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010126>
@@ -707,7 +677,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010126>
         skos:example "The fraction of recycled polymer sourced from consumer packaging rather than vehicle components."@en
     
     SubClassOf: 
-        pmd:PMD_0020102
+        <https://w3id.org/pmd/automatce/AUTOMATCE_0010123>
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010127>
@@ -732,17 +702,6 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010128>
         pmd:PMD_0000000
     
     
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010129>
-
-    Annotations: 
-        rdfs:label "physical dimension"@en,
-        skos:definition "A quality that characterizes a physical extent or dimensional feature of a material entity, product, component, or geometric feature."@en,
-        skos:example "Length, width, thickness, or diameter used to characterize an automotive component."@en
-    
-    SubClassOf: 
-        pmd:PMD_0040001
-    
-    
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010330>
 
     Annotations: 
@@ -754,18 +713,6 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010330>
     
     SubClassOf: 
         pmd:PMD_0020133
-    
-    
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010331>
-
-    Annotations: 
-        rdfs:comment "Expected value datatype: xsd:float; expected unit: percent."@en,
-        rdfs:label "mass fraction"@en,
-        skos:definition "A mass proportion that quantifies a constituent mass relative to the total mass of the containing material, part, or product."@en,
-        skos:example "The mass fraction of glass fibers in a PA66-GF25 compound."@en
-    
-    SubClassOf: 
-        pmd:PMD_0020102
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010332>
@@ -859,7 +806,7 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010339>
         skos:example "Pellets, flakes, powder, sheet, or compound recorded as a material format."@en
     
     SubClassOf: 
-        obo:BFO_0000019
+        pmd:PMD_0050155
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010340>
@@ -940,18 +887,6 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010347>
     
     SubClassOf: 
         obo:IAO_0020000
-    
-    
-Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010348>
-
-    Annotations: 
-        rdfs:comment "Expected value datatype: xsd:float; expected unit: dm3/kg."@en,
-        rdfs:label "specific volume"@en,
-        skos:definition "An intensive quality that quantifies volume per unit mass of a material."@en,
-        skos:example "Specific volume of a polymer melt used in pVT data for process simulation."@en
-    
-    SubClassOf: 
-        pmd:PMD_0020131
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010349>
@@ -1066,8 +1001,17 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010357>
         skos:example "0.91 dm3/kg recorded as the specific volume datum of a pVT data point."@en
     
     SubClassOf: 
-        obo:OBI_0001933,
-        obo:IAO_0000136 some <https://w3id.org/pmd/automatce/AUTOMATCE_0010348>
+        obo:OBI_0001933
+    
+    
+Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0030006>
+
+    Annotations: 
+        rdfs:label "reinforcement role"@en,
+        skos:definition "role of a 'PortionOfDisconnectedMatter' that implies being hosted in a matrix and results in increased strength, crack resistance, toughness, or durability."@en
+    
+    SubClassOf: 
+        pmd:PMD_0020001
     
     
 Class: log:LOG_1000079
@@ -1180,6 +1124,9 @@ Class: pmd:PMD_0020104
     
 Class: pmd:PMD_0020131
 
+    SubClassOf: 
+        pmd:PMD_0020353
+    
     
 Class: pmd:PMD_0020132
 
@@ -1190,6 +1137,9 @@ Class: pmd:PMD_0020133
 Class: pmd:PMD_0020150
 
     
+Class: pmd:PMD_0020353
+
+    
 Class: pmd:PMD_0025001
 
     
@@ -1197,6 +1147,12 @@ Class: pmd:PMD_0040001
 
     
 Class: pmd:PMD_0050004
+
+    
+Class: pmd:PMD_0050155
+
+    
+Class: pmd:PMD_0080029
 
     
 Class: pmd:PMD_0080108

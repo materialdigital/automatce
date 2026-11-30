@@ -69,3 +69,16 @@ http://purl.obolibrary.org/obo/OBI_0001931 #scalar value specification
 http://purl.obolibrary.org/obo/RO_0000086 #has quality
 http://purl.obolibrary.org/obo/BFO_0000051 #has part
 https://w3id.org/pmd/co/PMD_0080204 #water absorption
+https://w3id.org/pmd/co/PMD_0060000 #elongation
+https://w3id.org/pmd/co/PMD_0080176 #shear viscosity
+https://w3id.org/pmd/co/PMD_0080079 #humidity
+https://w3id.org/pmd/co/PMD_0080045 #environmental temperature
+https://w3id.org/pmd/co/PMD_0060007 #material specification
+https://w3id.org/pmd/co/PMD_0020260 #specific heat capacity (per mass)
+https://w3id.org/pmd/co/PMD_0080039 #specific heat capacity
+https://w3id.org/pmd/co/PMD_0080168 #flexural modulus
+https://w3id.org/pmd/co/PMD_0080152 #impact strength
+https://w3id.org/pmd/co/PMD_0080156 #flexural strength
+https://w3id.org/pmd/co/PMD_0060004 #percentage elongation after fracture
+https://w3id.org/pmd/co/PMD_0020415 #timepoint
+http://purl.obolibrary.org/obo/IAO_0000098 #data format specification
