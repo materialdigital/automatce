@@ -125,6 +125,9 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010294>
         skos:definition "A date value specification that records when a simulation card or material model was calibrated."@en,
         skos:example "The calibration time of a material card used in an injection molding simulation."@en
     
+    SubClassOf: 
+        pmd:PMD_0020415
+    
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010296>
 
@@ -446,6 +449,9 @@ Class: pmd:PMD_0000967
 
     
 Class: pmd:PMD_0001044
+
+    
+Class: pmd:PMD_0020415
 
     
 Class: pmd:PMD_0200002

@@ -806,6 +806,9 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010226>
         skos:definition "A date value specification that records the time at which a measurement was made."@en,
         skos:example "2024-01-01T14:23:00+01:00 recorded as a measurement timestamp."@en
     
+    SubClassOf: 
+        pmd:PMD_0020415
+    
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010227>
 
@@ -815,6 +818,9 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010227>
         skos:definition "A date value specification that records the start time of a process step."@en,
         skos:example "The start timestamp of a sorting step in a recycling batch process."@en
     
+    SubClassOf: 
+        pmd:PMD_0020415
+    
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010228>
 
@@ -823,6 +829,9 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010228>
         rdfs:label "end timestamp"@en,
         skos:definition "A date value specification that records the end time of a process step."@en,
         skos:example "The end timestamp of a washing step in a recycling batch process."@en
+    
+    SubClassOf: 
+        pmd:PMD_0020415
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010229>
@@ -1164,6 +1173,9 @@ Class: pmd:PMD_0020133
 
     
 Class: pmd:PMD_0020150
+
+    
+Class: pmd:PMD_0020415
 
     
 Class: pmd:PMD_0040001

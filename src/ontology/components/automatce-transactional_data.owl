@@ -223,6 +223,9 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010098>
         skos:definition "A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured."@en,
         skos:example "The year 2019 recorded as the construction year of a vehicle."@en
     
+    SubClassOf: 
+        pmd:PMD_0020415
+    
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010160>
 
@@ -266,6 +269,9 @@ Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010163>
         skos:altLabel "date of production"@en,
         skos:definition "A date value specification that records when a vehicle, component, product, or material batch was produced."@en,
         skos:example "The production date of a vehicle read from manufacturer records."@en
+    
+    SubClassOf: 
+        pmd:PMD_0020415
     
     
 Class: <https://w3id.org/pmd/automatce/AUTOMATCE_0010164>
@@ -466,5 +472,8 @@ Class: pmd:PMD_0000008
 
     
 Class: pmd:PMD_0001044
+
+    
+Class: pmd:PMD_0020415
 
     
