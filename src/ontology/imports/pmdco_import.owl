@@ -15,9 +15,9 @@ Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 
 
 Ontology(<https://w3id.org/pmd/automatce/imports/pmdco_import.owl>
-<https://w3id.org/pmd/automatce/releases/2026-11-27/imports/pmdco_import.owl>
+<https://w3id.org/pmd/automatce/releases/2026-11-30/imports/pmdco_import.owl>
 Annotation(<http://purl.org/dc/elements/1.1/source> <https://w3id.org/pmd/co/3.1.2>)
-Annotation(owl:versionInfo "2026-11-27")
+Annotation(owl:versionInfo "2026-11-30")
 
 Declaration(Class(obo:BFO_0000001))
 Declaration(Class(obo:BFO_0000002))
@@ -141,6 +141,7 @@ Declaration(Class(obo:IAO_0000010))
 Declaration(Class(obo:IAO_0000027))
 Declaration(Class(obo:IAO_0000030))
 Declaration(Class(obo:IAO_0000033))
+Declaration(Class(obo:IAO_0000098))
 Declaration(Class(obo:IAO_0000104))
 Declaration(Class(obo:IAO_0000109))
 Declaration(Class(obo:IAO_0000310))
@@ -186,6 +187,7 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0000520>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000521>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000522>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000524>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0000530>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000538>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000549>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000551>))
@@ -212,6 +214,7 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0000802>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000833>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000845>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000848>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0000849>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000851>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000852>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0000853>))
@@ -351,6 +354,7 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0020230>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020243>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020258>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020259>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020260>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020265>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020269>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020271>))
@@ -376,12 +380,14 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0020309>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020311>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020312>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020313>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020316>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020317>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020318>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020319>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020331>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020332>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020335>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020339>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020352>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020353>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020364>))
@@ -391,6 +397,7 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0020367>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020369>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020370>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0020380>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0020415>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023000>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023001>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023002>))
@@ -398,6 +405,7 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0023003>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023004>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023007>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023023>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0023024>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023026>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023027>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0023035>))
@@ -423,14 +431,29 @@ Declaration(Class(<https://w3id.org/pmd/co/PMD_0050118>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0050133>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0050137>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0050155>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0060000>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0060003>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0060004>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0060007>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0060014>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0060016>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080019>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080022>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080029>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080034>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080039>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080045>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080050>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080079>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080101>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080108>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080116>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080150>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080152>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080156>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080168>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080174>))
+Declaration(Class(<https://w3id.org/pmd/co/PMD_0080176>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0080204>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0090008>))
 Declaration(Class(<https://w3id.org/pmd/co/PMD_0090012>))
@@ -1144,7 +1167,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025006> "process at
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0025006> "A relation between a process attribute and a process, which \"bears\" the attribute."@en)
 AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0025006> "Tensile rate is a process attribute of tensile test"@en)
 
-# Object Property: <https://w3id.org/pmd/co/PMD_0025013> (verändert die Qualität)
+# Object Property: <https://w3id.org/pmd/co/PMD_0025013> (changes quality)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025013> "changes quality"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0025013> "verändert die Qualität"@de)
@@ -1959,6 +1982,13 @@ AnnotationAssertion(rdfs:label obo:IAO_0000033 "directive information entity"@en
 SubClassOf(obo:IAO_0000033 obo:IAO_0000030)
 SubClassOf(obo:IAO_0000033 ObjectSomeValuesFrom(obo:IAO_0000136 obo:BFO_0000017))
 
+# Class: obo:IAO_0000098 (data format specification)
+
+AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000098 "A data format specification is the information content borne by the document published defining the specification.
+Example: The ISO document specifying what encompasses an XML document; The instructions in a XSD file"@en)
+AnnotationAssertion(rdfs:label obo:IAO_0000098 "data format specification"@en)
+SubClassOf(obo:IAO_0000098 obo:IAO_0000033)
+
 # Class: obo:IAO_0000104 (plan specification)
 
 AnnotationAssertion(obo:IAO_0000115 obo:IAO_0000104 "A directive information entity with action specifications and objective specifications as parts, and that may be concretized as a realizable entity that, if realized, is realized in a process in which the bearer tries to achieve the objectives by taking the actions specified."@en)
@@ -2019,7 +2049,7 @@ EquivalentClasses(obo:IAO_0020010 ObjectIntersectionOf(obo:COB_0000035 ObjectSom
 SubClassOf(obo:IAO_0020010 obo:COB_0000035)
 SubClassOf(obo:IAO_0020010 ObjectSomeValuesFrom(obo:OBI_0000299 obo:IAO_0020000))
 
-# Class: obo:NCBITaxon_9606 (Homo sapiens)
+# Class: obo:NCBITaxon_9606 (homo sapiens)
 
 AnnotationAssertion(rdfs:label obo:NCBITaxon_9606 "Homo sapiens")
 AnnotationAssertion(rdfs:label obo:NCBITaxon_9606 "homo sapiens")
@@ -2308,6 +2338,15 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000524> "assembling
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000524> "An assembling process is a manufacturing process that mounts or demounts components."@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000524> <https://w3id.org/pmd/co/PMD_0000833>)
 
+# Class: <https://w3id.org/pmd/co/PMD_0000530> (bending testing process)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000530> "Biegeprüfverfahren"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000530> "bending testing process"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000530> "A mechanical property analyzing process that measures the resistance of a material to bending forces, determining its flexural strength and stiffness."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000530> "Ein Mechanische Eigenschaften Analyseverfahren, das den Widerstand eines Materials gegen Biegekräfte misst und seine Biegefestigkeit und Steifigkeit bestimmt."@de)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0000530> "Testing the flexural strength of a plastic beam to ensure it can withstand the required load in an engineering application."@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0000530> <https://w3id.org/pmd/co/PMD_0000849>)
+
 # Class: <https://w3id.org/pmd/co/PMD_0000538> (bulk)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000538> "bulk"@en)
@@ -2336,7 +2375,7 @@ AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000551> "The c
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000551> <https://w3id.org/pmd/co/PMD_0025001>)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000551> ObjectSomeValuesFrom(obo:RO_0000080 ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0000000> ObjectSomeValuesFrom(obo:BFO_0000051 <https://w3id.org/pmd/co/PMD_0020140>))))
 
-# Class: <https://w3id.org/pmd/co/PMD_0000553> (chemical potential)
+# Class: <https://w3id.org/pmd/co/PMD_0000553> (chemisches Potential)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000553> "chemical potential"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000553> "chemisches Potential"@de)
@@ -2538,6 +2577,15 @@ AnnotationAssertion(owl:deprecated <https://w3id.org/pmd/co/PMD_0000848> "true"^
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000848> "DEPRECATED A mechanical property is a material property which is a characteristic of material M. Mechanical property has realization in a stimulating process (in most cases, application of mechanical load), and the stimulating process is an occurent part of another process, in which an object O that is an instance of M participates."@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000848> "DEPRECATED Eine mechanische Eigenschaft ist eine Materialeigenschaft, die eine Eigenschaft des Materials M ist. Eine mechanische Eigenschaft wird in einem stimulierenden Prozess (in den meisten Fällen durch Anwendung einer mechanischen Belastung) verwirklicht, und der stimulierende Prozess ist ein stattfindender Teil eines anderen Prozesses, an dem ein Objekt O, das eine Instanz von M ist, teilnimmt."@de)
 
+# Class: <https://w3id.org/pmd/co/PMD_0000849> (Mechanische Eigenschaften Analyseverfahren)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000849> "Mechanische Eigenschaften Analyseverfahren"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000849> "mechanical property analyzing process"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000849> "An assay that evaluates the mechanical characteristics of materials, such as strength, hardness, elasticity, and tensile properties, often through tests that measure response to forces and loads."@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0000849> "Eine Analyse, die die mechanischen Eigenschaften von Materialien bewertet, wie z.B. Festigkeit, Härte, Elastizität und Zugfestigkeit, oft durch Tests, die die Reaktion auf Kräfte und Lasten messen."@de)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0000849> obo:OBI_0000070)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0000849> ObjectSomeValuesFrom(obo:RO_0009006 <https://w3id.org/pmd/co/PMD_0020311>))
+
 # Class: <https://w3id.org/pmd/co/PMD_0000851> (melting point)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000851> "Schmelzpunkt"@de)
@@ -2696,7 +2744,7 @@ SubClassOf(<https://w3id.org/pmd/co/PMD_0000952> <https://w3id.org/pmd/co/PMD_00
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000952> <https://w3id.org/pmd/co/PMD_0023004>)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0000952> ObjectIntersectionOf(ObjectUnionOf(ObjectSomeValuesFrom(obo:BFO_0000054 ObjectIntersectionOf(obo:BFO_0000015 ObjectSomeValuesFrom(obo:BFO_0000117 <https://w3id.org/pmd/co/PMD_0020258>))) ObjectSomeValuesFrom(obo:RO_0000052 <https://w3id.org/pmd/co/PMD_0000068>)) ObjectSomeValuesFrom(obo:RO_0000052 <https://w3id.org/pmd/co/PMD_0000001>) ObjectSomeValuesFrom(obo:RO_0002328 <https://w3id.org/pmd/co/PMD_0020200>) ObjectSomeValuesFrom(obo:RO_0002328 <https://w3id.org/pmd/co/PMD_0080019>)))
 
-# Class: <https://w3id.org/pmd/co/PMD_0000965> (surface layer (fiat object part))
+# Class: <https://w3id.org/pmd/co/PMD_0000965> (Oberflächenschicht (Fiat-Objektteil))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000965> "Oberflächenschicht (Fiat-Objektteil)"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0000965> "surface layer (fiat object part)"@en)
@@ -3690,6 +3738,14 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020259> "chemical p
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020259> "a property that is commonly associated with the domain of chemistry"@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0020259> <https://w3id.org/pmd/co/PMD_0020265>)
 
+# Class: <https://w3id.org/pmd/co/PMD_0020260> (specific heat capacity (per mass))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020260> "specific heat capacity (per mass)"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020260> "heat capacity of a specific mass of a material or substance"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020260> <https://w3id.org/pmd/co/PMD_0000777>)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020260> ObjectSomeValuesFrom(obo:RO_0000052 ObjectUnionOf(obo:CHEBI_59999 <https://w3id.org/pmd/co/PMD_0000000>)))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020260> ObjectSomeValuesFrom(obo:RO_0002328 ObjectIntersectionOf(obo:BFO_0000001 ObjectSomeValuesFrom(obo:RO_0000086 <https://w3id.org/pmd/co/PMD_0020133>))))
+
 # Class: <https://w3id.org/pmd/co/PMD_0020265> (property)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020265> "property"@en)
@@ -3864,6 +3920,12 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020313> "thermodyna
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020313> "a property that is commonly associated with the domain of thermodynamics"@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0020313> <https://w3id.org/pmd/co/PMD_0020265>)
 
+# Class: <https://w3id.org/pmd/co/PMD_0020316> (fluid mechanics property)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020316> "fluid mechanics property"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020316> "a property that is commonly associated with the domain of fluid mechanics"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020316> <https://w3id.org/pmd/co/PMD_0020265>)
+
 # Class: <https://w3id.org/pmd/co/PMD_0020317> (an objects property)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020317> "an objects property"@en)
@@ -3906,6 +3968,12 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020335> "characteri
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020335> "a property that is commonly associated with the domain of materials science and engineering"@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0020335> <https://w3id.org/pmd/co/PMD_0020265>)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0020335> ObjectSomeValuesFrom(obo:RO_0000052 ObjectUnionOf(<https://w3id.org/pmd/co/PMD_0000000> ObjectIntersectionOf(ObjectUnionOf(obo:BFO_0000024 obo:BFO_0000027 obo:BFO_0000029 obo:BFO_0000030) ObjectSomeValuesFrom(obo:BFO_0000050 <https://w3id.org/pmd/co/PMD_0000000>)))))
+
+# Class: <https://w3id.org/pmd/co/PMD_0020339> (fission)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020339> "fission"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020339> "a process of separating one entity into multiple"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020339> obo:BFO_0000015)
 
 # Class: <https://w3id.org/pmd/co/PMD_0020352> (elastic strain energy)
 
@@ -3974,6 +4042,14 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020380> "multiaxial
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020380> "the 3D strain as represented by a tensor"@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0020380> <https://w3id.org/pmd/co/PMD_0080029>)
 
+# Class: <https://w3id.org/pmd/co/PMD_0020415> (timepoint)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/co/PMD_0020415> "Preferably expressed in UTC using time:inXSDDateTimeStamp.")
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020415> "timepoint"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020415> "a value specification of a point in time with respect to a reference time system, which defines the reference point."@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0020415> obo:OBI_0001933)
+SubClassOf(Annotation(rdfs:comment "Could be equivalent class") <https://w3id.org/pmd/co/PMD_0020415> ObjectSomeValuesFrom(obo:IAO_0000136 obo:BFO_0000203))
+
 # Class: <https://w3id.org/pmd/co/PMD_0023000> (fundamental quality of system)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023000> "fundamental quality of system"@en)
@@ -4022,6 +4098,13 @@ AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023023> "fluid prop
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0023023> "a 'property by bearer' that indicates that its bearer is a fluid"@en)
 EquivalentClasses(<https://w3id.org/pmd/co/PMD_0023023> ObjectUnionOf(ObjectSomeValuesFrom(obo:RO_0000052 <https://w3id.org/pmd/co/PMD_0020113>) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025999> <https://w3id.org/pmd/co/PMD_0020113>)))
 SubClassOf(<https://w3id.org/pmd/co/PMD_0023023> <https://w3id.org/pmd/co/PMD_0023003>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0023024> (viscous fluid property)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0023024> "viscous fluid property"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0023024> "'fluid property' that indicates that its bearer is a viscous fluid"@en)
+EquivalentClasses(<https://w3id.org/pmd/co/PMD_0023024> ObjectUnionOf(ObjectSomeValuesFrom(obo:RO_0000052 ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0020113> ObjectSomeValuesFrom(obo:RO_0000053 <https://w3id.org/pmd/co/PMD_0080174>))) ObjectSomeValuesFrom(<https://w3id.org/pmd/co/PMD_0025999> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0020113> ObjectSomeValuesFrom(obo:RO_0000053 <https://w3id.org/pmd/co/PMD_0080174>)))))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0023024> <https://w3id.org/pmd/co/PMD_0023023>)
 
 # Class: <https://w3id.org/pmd/co/PMD_0023026> (spontaneous process)
 
@@ -4241,6 +4324,60 @@ AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0050155> "Das s
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0050155> "Extemsive quality, the visible makeup characteristic (spatial form or contour) of a particular item or kind of item."@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0050155> <https://w3id.org/pmd/co/PMD_0020353>)
 
+# Class: <https://w3id.org/pmd/co/PMD_0060000> (elongation)
+
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/co/PMD_0060000> "from cto:
+'characteristic of' some 
+    ('mechanical property analyzing process'
+     and ('has specified input' some 
+        (object
+         and ('has characteristic' some 'gauge length'))))")
+AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/co/PMD_0060000> "in tto:
+'realized in' some 
+    ('tensile testing process'
+     and ('has specified input' some 
+        (object
+         and ('has quality' some 'original gauge length'))))")
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0060000> "elongation"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0060000> "increase in the original gauge length at any moment during the test")
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060000> obo:BFO_0000017)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060000> <https://w3id.org/pmd/co/PMD_0020311>)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060000> <https://w3id.org/pmd/co/PMD_0023004>)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060000> ObjectSomeValuesFrom(obo:BFO_0000054 <https://w3id.org/pmd/co/PMD_0000849>))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060000> ObjectSomeValuesFrom(obo:RO_0000052 <https://w3id.org/pmd/co/PMD_0000000>))
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060000> ObjectSomeValuesFrom(obo:RO_0002328 <https://w3id.org/pmd/co/PMD_0060016>))
+
+# Class: <https://w3id.org/pmd/co/PMD_0060003> (percentage elongation)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0060003> "percentage elongation"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0060003> "elongation expressed as a percentage of the original gauge length")
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060003> <https://w3id.org/pmd/co/PMD_0060000>)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060003> ObjectSomeValuesFrom(obo:RO_0002328 <https://w3id.org/pmd/co/PMD_0023002>))
+
+# Class: <https://w3id.org/pmd/co/PMD_0060004> (percentage elongation after fracture)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0060004> "percentage elongation after fracture"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0060004> "permanent elongation of the gauge length after fracture (L_u − L_o), expressed as a percentage of the original gauge length")
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060004> <https://w3id.org/pmd/co/PMD_0060003>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0060007> (material specification)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0060007> "material specification"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0060007> "A directive information entity that defines the composition, properties, performance criteria, and acceptable standards for a material, guiding its selection, processing, and application in a specific context."@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060007> obo:IAO_0000033)
+
+# Class: <https://w3id.org/pmd/co/PMD_0060014> (gauge length)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0060014> "gauge length"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0060014> "length of the parallel portion of the test piece on which elongation is measured at any moment during the test")
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060014> <https://w3id.org/pmd/co/PMD_0040001>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0060016> (original gauge length)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0060016> "original gauge length"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0060016> "length between gauge length marks on the test piece measured at room temperature before the test")
+SubClassOf(<https://w3id.org/pmd/co/PMD_0060016> <https://w3id.org/pmd/co/PMD_0060014>)
+
 # Class: <https://w3id.org/pmd/co/PMD_0080019> (Fläche)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080019> "Fläche"@de)
@@ -4280,6 +4417,24 @@ AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080034> "Elast
 AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080034> "Steel loaded to 200 MPa exhibits an elastic strain of about 0.001, fully recovered upon unloading"@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0080034> <https://w3id.org/pmd/co/PMD_0080029>)
 
+# Class: <https://w3id.org/pmd/co/PMD_0080039> (spezifische Wärmekapazität)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080039> "specific heat capacity"@en)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080039> "spezifische Wärmekapazität"@de)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080039> "Specific heat capacity is the heat capacity of a sample divided by its mass, representing the heat required to raise temperature by one unit"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080039> "Spezifische Wärmekapazität ist die Wärmekapazität einer Probe geteilt durch ihre Masse und repräsentiert die erforderliche Wärme, um die Temperatur um eine Einheit zu erhöhen"@de)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080039> "Water has a specific heat capacity of 4182 J/(kg·K), making it an effective coolant"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080039> <https://w3id.org/pmd/co/PMD_0020313>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0080045> (Umgebungstemperatur)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080045> "Umgebungstemperatur"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080045> "environmental temperature"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080045> "Environmental temperature describes the observed temperature surrounding a tangible object, including room temperature and temperatures measured in test chambers"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080045> "Umgebungstemperatur ist die Eigenschaft, die die beobachtete Temperatur in der Umgebung eines betrachteten materiellen Objekts beschreibt. Dazu gehören Raumtemperatur und die in Prüfkammern gemessenen Temperaturen"@de)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080045> "A circuit board operates at an environmental temperature of 85 C in a high-reliability application"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080045> <https://w3id.org/pmd/co/PMD_0020353>)
+
 # Class: <https://w3id.org/pmd/co/PMD_0080050> (entropy)
 
 AnnotationAssertion(rdfs:comment <https://w3id.org/pmd/co/PMD_0080050> "SI unit: joules per kelvin (J/K)
@@ -4290,6 +4445,15 @@ where k_B​ is the Boltzmann constant and W is the number of microstates."@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080050> "entropy"@en)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080050> "Entropy is a measure of the disorder or randomness of a system — more precisely, the number of microscopic arrangements (microstates) consistent with the system's macroscopic state."@en)
 SubClassOf(<https://w3id.org/pmd/co/PMD_0080050> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0020142> ObjectSomeValuesFrom(obo:RO_0000080 <https://w3id.org/pmd/co/PMD_0020128>)))
+
+# Class: <https://w3id.org/pmd/co/PMD_0080079> (Feuchtigkeit)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080079> "Feuchtigkeit"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080079> "humidity"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080079> "Die Luftfeuchtigkeit charakterisiert den Partialdruck der Luft, der durch den Wasserdampfgehalt entsteht, definiert als das Verhältnis von Wassermasse zu Volumen des Medium-Wasser-Gemisches"@de)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080079> "Humidity characterizes air's partial pressure exerted by water vapor content, defined as the mass of water to volume of the medium-water mixture"@en)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080079> "A drying oven maintains relative humidity below 5 % to prevent moisture absorption in polymer samples"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080079> <https://w3id.org/pmd/co/PMD_0020353>)
 
 # Class: <https://w3id.org/pmd/co/PMD_0080101> (mass concentration)
 
@@ -4321,6 +4485,69 @@ SubClassOf(<https://w3id.org/pmd/co/PMD_0080116> obo:BFO_0000019)
 SubClassOf(Annotation(rdfs:comment "In field theories (e.g., gravity, electrostatics), the potential becomes a field ϕ(r⃗), and the force is recovered via:
 F=−∇ϕ(r⃗)F
 This is the spatial analogue: instead of asking \"how does energy change per unit carrier added?\", you ask \"how does energy change per unit carrier moved in space?\""@en) <https://w3id.org/pmd/co/PMD_0080116> ObjectIntersectionOf(ObjectSomeValuesFrom(obo:RO_0002328 <https://w3id.org/pmd/co/PMD_0020142>) ObjectSomeValuesFrom(obo:RO_0002328 <https://w3id.org/pmd/co/PMD_0020319>)))
+
+# Class: <https://w3id.org/pmd/co/PMD_0080150> (Zähigkeit)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080150> "Zähigkeit"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080150> "toughness"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080150> "Zähigkeit"@de)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080150> "toughness"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080150> "Toughness describes the resistance of a material to fracture or crack propagation, determined by its ability to absorb mechanical energy during deformation"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080150> "Zähigkeit beschreibt die Widerstandsfähigkeit eines Werkstoffs gegen Bruch oder Rissausbreitung, bestimmt durch die Fähigkeit zur Absorption von mechanischer Energie bei Verformung"@de)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080150> "High-toughness tool steel absorbs 80 J before fracture in a Charpy V-notch test at room temperature"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080150> <https://w3id.org/pmd/co/PMD_0020335>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0080152> (impact strength)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080152> "Schlagzähigkeit"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080152> "impact strength"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080152> "Schlagfestigkeit"@de)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080152> "Schlagzähigkeit"@de)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080152> "impact strength"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080152> "mpact strength"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080152> "Impact strength is the ability of a material to absorb energy and plastically deform without fracturing under dynamic load"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080152> "Schlagzähigkeit bezeichnet die Fähigkeit eines Materials, Energie zu absorbieren und bei Anwendung einer dynamischen Last plastisch zu verformen, ohne dass es bricht"@de)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080152> "A Charpy impact test on notched steel gives an impact strength of 120 J, indicating good toughness"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080152> <https://w3id.org/pmd/co/PMD_0080150>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0080156> (flexural strength)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080156> "flexural strength"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080156> "Flexural strength indicates a material's ability to resist deformation under flexural load"@en)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080156> "A ceramic bending bar fractures at a flexural strength of 350 MPa in a three-point bend test"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080156> obo:BFO_0000017)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080156> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0000952> ObjectSomeValuesFrom(obo:BFO_0000054 <https://w3id.org/pmd/co/PMD_0000596>) ObjectSomeValuesFrom(obo:BFO_0000054 <https://w3id.org/pmd/co/PMD_0020339>)))
+
+# Class: <https://w3id.org/pmd/co/PMD_0080168> (flexural modulus)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080168> "Biegemodul"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080168> "flexural modulus"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080168> "bending modulus"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080168> "Flexural modulus is a stiffness quality of a material that specifies the ratio of stress to strain in the elastic region of a bending test, representing resistance to elastic deformation under flexural load"@en)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080168> "Flexural modulus of a glass-fibre reinforced polyamide measured as 9.5 GPa under ISO 178 three-point bending test conditions."@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080168> ObjectIntersectionOf(<https://w3id.org/pmd/co/PMD_0000618> ObjectSomeValuesFrom(obo:RO_0009007 <https://w3id.org/pmd/co/PMD_0000530>)))
+
+# Class: <https://w3id.org/pmd/co/PMD_0080174> (viscosity)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080174> "Viskosität"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080174> "viscosity"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080174> "Viskosität"@de)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080174> "viscosity"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080174> "Viscosity measures a fluid's resistance to flow"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080174> "Viskosität misst den Widerstand eines Fluids gegen den Fluss"@de)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080174> "Honey at 25 C has a viscosity of about 10 Pa·s, flowing slowly under gravity"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080174> <https://w3id.org/pmd/co/PMD_0020316>)
+
+# Class: <https://w3id.org/pmd/co/PMD_0080176> (Scherviskosität)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080176> "Scherviskosität"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0080176> "shear viscosity"@en)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080176> "Scherviskosität"@de)
+AnnotationAssertion(skos:altLabel <https://w3id.org/pmd/co/PMD_0080176> "shear viscosity"@en)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080176> "Scherviskosität misst den Widerstand eines Fluids gegen Scherfluss"@de)
+AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0080176> "Shear viscosity measures a fluid's resistance to shear flow"@en)
+AnnotationAssertion(skos:example <https://w3id.org/pmd/co/PMD_0080176> "The shear viscosity of glycerol at 25 C is about 1.5 Pa·s, much higher than water"@en)
+SubClassOf(<https://w3id.org/pmd/co/PMD_0080176> <https://w3id.org/pmd/co/PMD_0080174>)
 
 # Class: <https://w3id.org/pmd/co/PMD_0080204> (Wasseraufnahme)
 
@@ -4423,7 +4650,7 @@ AnnotationAssertion(owl:deprecated <https://w3id.org/pmd/co/PMD_0020007> "true"^
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020007> "Monoklines Bravais-Gitter mit primitiver Zentrierung (mP) mit einer zweizähligen Rotationsachse mit einem schiefen Winkel und zwei rechten Winkeln zwischen den Achsen der Elementarzellen"@de)
 AnnotationAssertion(skos:definition <https://w3id.org/pmd/co/PMD_0020007> "monoclinic Bravais lattice with primitive centering (mP), having one 2-fold rotation axis with one oblique angle and two right angles between unit cell axes"@en)
 
-# Individual: <https://w3id.org/pmd/co/PMD_0020008> (Bravais-Gitter monoklin basiszentriert)
+# Individual: <https://w3id.org/pmd/co/PMD_0020008> (OBSOLETE bravais lattice monoclinic base-centered)
 
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020008> "Bravais-Gitter monoklin basiszentriert"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/pmd/co/PMD_0020008> "OBSOLETE bravais lattice monoclinic base-centered"@en)

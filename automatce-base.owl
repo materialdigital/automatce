@@ -16,7 +16,7 @@
      xmlns:void="http://rdfs.org/ns/void#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/pmd/automatce/automatce-base.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/pmd/automatce/releases/2026-11-27/automatce-base.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/automatce/releases/2026-11-30/automatce-base.owl"/>
         <dc:type rdf:resource="http://purl.obolibrary.org/obo/IAO_8000001"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0473-0070"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0744-8855"/>
@@ -29,7 +29,7 @@
         <dc:description>Application ontology for automotive circular-economy product, material, sustainability, usage, dismantling, engineering and transactional data aligned to PMDCore and BFO 2020.</dc:description>
         <dc:license rdf:resource="https://w3id.org/pmd/automatce.owl#CC-BY-4.0"/>
         <dc:title>Automotive Circular Economy Ontology</dc:title>
-        <owl:versionInfo>2026-11-27</owl:versionInfo>
+        <owl:versionInfo>2026-11-30</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -137,6 +137,12 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/BFO_0000196 -->
+
+    <owl:ObjectProperty rdf:about="http://purl.obolibrary.org/obo/BFO_0000196"/>
     
 
 
@@ -443,7 +449,24 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000004 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000004">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000868"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000868"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <owl:disjointWith rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000005"/>
         <rdfs:comment xml:lang="en">Organic colorants (dyes) offer high color strength and brightness but may have lower thermal stability than pigments.</rdfs:comment>
         <rdfs:label xml:lang="en">organic colorant</rdfs:label>
@@ -456,7 +479,24 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000005 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000005">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010001"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">Inorganic colorants (pigments) are generally insoluble and provide opacity and high heat stability.</rdfs:comment>
         <rdfs:label xml:lang="en">inorganic colorant</rdfs:label>
         <skos:definition xml:lang="en">An engineered material used as an inorganic colorant in a polymer, coating, or other material system.</skos:definition>
@@ -493,7 +533,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000008 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000008">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
         <rdfs:comment xml:lang="en">Can be defined descriptively (Red) or metrologically (L*a*b* coordinates).</rdfs:comment>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:string; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">color</rdfs:label>
@@ -667,45 +707,6 @@
     
 
 
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000022 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000022">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000848"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: not specified.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Indicates ductility. Low strain at break (less than 5%) suggests brittle behavior.</rdfs:comment>
-        <rdfs:label xml:lang="en">strain at break</rdfs:label>
-        <skos:definition xml:lang="en">A mechanical property that quantifies specimen strain at rupture.</skos:definition>
-        <skos:example xml:lang="en">3% strain at break for a glass-filled polyamide.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000023 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000023">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: Pa.s.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Used in injection molding simulations to predict mold filling.</rdfs:comment>
-        <rdfs:label xml:lang="en">viscosity</rdfs:label>
-        <skos:definition xml:lang="en">An intensive quality that quantifies a fluid material&apos;s resistance to flow.</skos:definition>
-        <skos:example xml:lang="en">The melt viscosity of polypropylene at 230 degC.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000025 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000025">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000023"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: Pa.s.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Polymers are non-Newtonian; their shear viscosity decreases as shear rate increases (shear thinning).</rdfs:comment>
-        <rdfs:label xml:lang="en">shear viscosity</rdfs:label>
-        <skos:definition xml:lang="en">A viscosity that quantifies resistance to flow under shear deformation.</skos:definition>
-        <skos:example xml:lang="en">Viscosity curve data required for Moldflow simulation.</skos:example>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000026 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000026">
@@ -723,7 +724,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000027 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000027">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000981"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010344"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: 1/K.</rdfs:comment>
         <rdfs:comment xml:lang="en">Used to calculate dimensional change in assemblies that combine materials with different thermal expansion behavior.</rdfs:comment>
         <rdfs:label xml:lang="en">coefficient of linear thermal expansion</rdfs:label>
@@ -731,71 +732,6 @@
         <skos:definition xml:lang="en">A thermal property that quantifies fractional length change per unit temperature change.</skos:definition>
         <skos:example xml:lang="en">CLTE measured parallel and normal to fiber orientation in a reinforced polymer part.</skos:example>
         <co:PMD_0050117>CLTE</co:PMD_0050117>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000028 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000028">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000777"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: J kg^-1 K^-1.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Used to calculate cooling times in injection molding.</rdfs:comment>
-        <rdfs:label xml:lang="en">specific heat capacity</rdfs:label>
-        <skos:definition xml:lang="en">A heat capacity that quantifies heat required to raise the temperature of unit mass of a substance by one temperature unit.</skos:definition>
-        <skos:example xml:lang="en">A specific heat capacity of 1700 J kg^-1 K^-1 for polypropylene.</skos:example>
-        <co:PMD_0050117>Cp</co:PMD_0050117>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000029 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000029">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000952"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: kJ/m^2.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Often measured via Charpy or Izod notched impact tests.</rdfs:comment>
-        <rdfs:label xml:lang="en">impact strength</rdfs:label>
-        <skos:definition xml:lang="en">A strength that quantifies material resistance to fracture under impact loading.</skos:definition>
-        <skos:example xml:lang="en">45 kJ/m^2 notched impact strength for a bumper material.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000030 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000030">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000949"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: MPa / GPa.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Standard metric for stiffness in plastics (ISO 178).</rdfs:comment>
-        <rdfs:label xml:lang="en">flexural modulus</rdfs:label>
-        <skos:definition xml:lang="en">A stiffness that quantifies the ratio of flexural stress to flexural strain.</skos:definition>
-        <skos:example xml:lang="en">Flexural modulus of 8500 MPa for PA66-GF30.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000031 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000031">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000952"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: MPa / GPa.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Relevant for snap-fit joints in automotive interiors.</rdfs:comment>
-        <rdfs:label xml:lang="en">flexural strength</rdfs:label>
-        <skos:definition xml:lang="en">A strength that quantifies maximum stress under flexural loading before yielding or rupture.</skos:definition>
-        <skos:example xml:lang="en">250 MPa for a high-performance composite.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000032 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000032">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
-        <rdfs:comment xml:lang="en">Relevant for polyamides because moisture uptake changes mechanical properties.</rdfs:comment>
-        <rdfs:label xml:lang="en">humidity</rdfs:label>
-        <skos:definition xml:lang="en">An intensive quality that quantifies water vapor content in air surrounding a material.</skos:definition>
-        <skos:example xml:lang="en">50% Relative Humidity (standard conditioning atmosphere).</skos:example>
     </owl:Class>
     
 
@@ -815,7 +751,24 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010001 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010001">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000003"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000003"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">This class represents the additive material itself; the context-dependent function is represented by additive role.</rdfs:comment>
         <rdfs:label xml:lang="en">additive</rdfs:label>
         <skos:definition xml:lang="en">An engineered material intentionally incorporated in a base material in a comparatively small amount to modify processing behavior, performance properties, appearance, or cost.</skos:definition>
@@ -827,7 +780,24 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010002 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010002">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000845"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000845"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">The corresponding realizable entity is PMD Core matrix role; this class is used for material entities considered as the continuous phase of a composite.</rdfs:comment>
         <rdfs:label xml:lang="en">matrix</rdfs:label>
         <skos:definition xml:lang="en">An engineered material that forms the continuous phase of a composite material and binds or embeds reinforcement, filler, or dispersed material constituents.</skos:definition>
@@ -1634,7 +1604,6 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010098 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010098">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:label xml:lang="en">year of construction</rdfs:label>
         <skos:altLabel xml:lang="en">year of construction (Baujahr)</skos:altLabel>
         <skos:definition xml:lang="en">A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured.</skos:definition>
@@ -1646,7 +1615,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010100 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010100">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
         <rdfs:label xml:lang="en">environmental condition</rdfs:label>
         <skos:definition xml:lang="en">A quality of an environment that is relevant to material behavior, processing, testing, storage, use, or degradation.</skos:definition>
         <skos:example xml:lang="en">A conditioning atmosphere with specified temperature and relative humidity.</skos:example>
@@ -1657,7 +1626,24 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010101 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010101">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020001"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">The role borne by such a material in a composite is PMD Core filler role.</rdfs:comment>
         <rdfs:label xml:lang="en">filler</rdfs:label>
         <skos:altLabel xml:lang="en">fillers</skos:altLabel>
@@ -1782,7 +1768,6 @@
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010111">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000933"/>
         <rdfs:label xml:lang="en">thermal simulation</rdfs:label>
-        <skos:altLabel xml:lang="en">thermal expansion coefficient entity</skos:altLabel>
         <skos:definition xml:lang="en">A simulation process that represents heat transfer, temperature distribution, or thermally induced material behavior.</skos:definition>
         <skos:example xml:lang="en">A cooling simulation for an injection molded component.</skos:example>
     </owl:Class>
@@ -1816,7 +1801,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010114 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010114">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000848"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0080029"/>
         <rdfs:label xml:lang="en">quasistatic strain normal</rdfs:label>
         <skos:altLabel xml:lang="en">normal parameter quasi static strain</skos:altLabel>
         <skos:definition xml:lang="en">A mechanical property or simulation output quality that represents strain normal to a reference direction under quasistatic loading.</skos:definition>
@@ -1828,7 +1813,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010115 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010115">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000848"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0080029"/>
         <rdfs:label xml:lang="en">quasistatic strain parallel</rdfs:label>
         <skos:altLabel xml:lang="en">parallel parameter quasi static strain</skos:altLabel>
         <skos:definition xml:lang="en">A mechanical property or simulation output quality that represents strain parallel to a reference direction under quasistatic loading.</skos:definition>
@@ -1875,7 +1860,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010119 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010119">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">reutilization material share</rdfs:label>
         <skos:definition xml:lang="en">A mass proportion that quantifies the share of material from rework, regrind, or scrap that is reused within the process or production system that generated it.</skos:definition>
         <skos:example xml:lang="en">The percentage of in-process regrind returned to an injection molding feedstock.</skos:example>
@@ -1897,7 +1882,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010121 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010121">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">pre-consumer material share</rdfs:label>
         <skos:altLabel xml:lang="en">pre consumer shares</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies material content originating from pre-consumer production residues, by-products, rework, or scrap.</skos:definition>
@@ -1909,7 +1894,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010122 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010122">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">post-consumer material share</rdfs:label>
         <skos:altLabel xml:lang="en">post consumer shares</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies material content originating from products or materials recovered after consumer or user service.</skos:definition>
@@ -1945,7 +1930,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010125 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010125">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">automotive material share</rdfs:label>
         <skos:altLabel xml:lang="en">automotive</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies the share of material content originating from automotive sources.</skos:definition>
@@ -1957,7 +1942,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010126 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010126">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">non-automotive material share</rdfs:label>
         <skos:altLabel xml:lang="en">non automotive</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies the share of material content originating from non-automotive sources.</skos:definition>
@@ -1984,17 +1969,6 @@
         <rdfs:label xml:lang="en">primary material</rdfs:label>
         <skos:definition xml:lang="en">A material entity produced from virgin raw resources and used for the first time in a production process.</skos:definition>
         <skos:example xml:lang="en">Virgin PA66 resin produced from primary chemical feedstocks.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010129 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010129">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0040001"/>
-        <rdfs:label xml:lang="en">physical dimension</rdfs:label>
-        <skos:definition xml:lang="en">A quality that characterizes a physical extent or dimensional feature of a material entity, product, component, or geometric feature.</skos:definition>
-        <skos:example xml:lang="en">Length, width, thickness, or diameter used to characterize an automotive component.</skos:example>
     </owl:Class>
     
 
@@ -2163,7 +2137,6 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010163 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010163">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:label xml:lang="en">production date</rdfs:label>
         <skos:altLabel xml:lang="en">date of production</skos:altLabel>
         <skos:definition xml:lang="en">A date value specification that records when a vehicle, component, product, or material batch was produced.</skos:definition>
@@ -2700,7 +2673,6 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010226 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010226">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">measurement timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the time at which a measurement was made.</skos:definition>
@@ -2712,7 +2684,6 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010227 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010227">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">start timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the start time of a process step.</skos:definition>
@@ -2724,7 +2695,6 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010228 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010228">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">end timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the end time of a process step.</skos:definition>
@@ -3291,7 +3261,6 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010294 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010294">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">calibration time</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records when a simulation card or material model was calibrated.</skos:definition>
@@ -3300,24 +3269,12 @@
     
 
 
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010295 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010295">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:string; expected unit: not specified.</rdfs:comment>
-        <rdfs:label xml:lang="en">file format</rdfs:label>
-        <skos:definition xml:lang="en">An information content entity that identifies the format in which a file or simulation card is encoded.</skos:definition>
-        <skos:example xml:lang="en">A material-card file format recorded for simulation data exchange.</skos:example>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010296 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010296">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010306"/>
         <rdfs:label xml:lang="en">manufacturing simulation parameter</rdfs:label>
-        <skos:definition xml:lang="en">A value specification that provides an input, calibration, or output parameter for a manufacturing simulation.</skos:definition>
+        <skos:definition xml:lang="en">A value specification that provides an input or calibration value for a manufacturing simulation.</skos:definition>
         <skos:example xml:lang="en">Specific volume or viscosity data used as a manufacturing simulation parameter.</skos:example>
     </owl:Class>
     
@@ -3326,9 +3283,9 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010297 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010297">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010306"/>
         <rdfs:label xml:lang="en">structural simulation parameter</rdfs:label>
-        <skos:definition xml:lang="en">A value specification that provides an input, calibration, or output parameter for a structural simulation.</skos:definition>
+        <skos:definition xml:lang="en">A value specification that provides an input or calibration value for a structural simulation.</skos:definition>
         <skos:example xml:lang="en">Stress, strain, or temperature values used in a structural material model.</skos:example>
     </owl:Class>
     
@@ -3437,7 +3394,7 @@
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010306">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
         <rdfs:label xml:lang="en">simulation parameter</rdfs:label>
-        <skos:definition xml:lang="en">A value specification that supplies an input, calibration, boundary, or output value for a simulation.</skos:definition>
+        <skos:definition xml:lang="en">A value specification that supplies an input, calibration, or boundary value for a simulation.</skos:definition>
         <skos:example xml:lang="en">A stress, strain, temperature, viscosity, or specific-volume parameter used in a material card.</skos:example>
     </owl:Class>
     
@@ -3452,18 +3409,6 @@
         <skos:altLabel xml:lang="en">material weight</skos:altLabel>
         <skos:definition xml:lang="en">A mass quality that quantifies the amount of material in a part, batch, or composition entry.</skos:definition>
         <skos:example xml:lang="en">The mass of a polymer material fraction in a vehicle composition record.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010331 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010331">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: percent.</rdfs:comment>
-        <rdfs:label xml:lang="en">mass fraction</rdfs:label>
-        <skos:definition xml:lang="en">A mass proportion that quantifies a constituent mass relative to the total mass of the containing material, part, or product.</skos:definition>
-        <skos:example xml:lang="en">The mass fraction of glass fibers in a PA66-GF25 compound.</skos:example>
     </owl:Class>
     
 
@@ -3554,7 +3499,7 @@
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010339 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010339">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0050155"/>
         <rdfs:label xml:lang="en">material format</rdfs:label>
         <skos:definition xml:lang="en">A quality of a material that classifies the form in which the material is provided, handled, or processed.</skos:definition>
         <skos:example xml:lang="en">Pellets, flakes, powder, sheet, or compound recorded as a material format.</skos:example>
@@ -3638,18 +3583,6 @@
         <rdfs:label xml:lang="en">material name</rdfs:label>
         <skos:definition xml:lang="en">An identifier that records the name used for a material in a stated organization, standard, or data exchange.</skos:definition>
         <skos:example xml:lang="en">Ultramid used as a material name in a material data record.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010348 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010348">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: dm3/kg.</rdfs:comment>
-        <rdfs:label xml:lang="en">specific volume</rdfs:label>
-        <skos:definition xml:lang="en">An intensive quality that quantifies volume per unit mass of a material.</skos:definition>
-        <skos:example xml:lang="en">Specific volume of a polymer melt used in pVT data for process simulation.</skos:example>
     </owl:Class>
     
 
@@ -3770,12 +3703,6 @@
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010357">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010348"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: dm3/kg or cm3/g.</rdfs:comment>
         <rdfs:label xml:lang="en">pressure-volume-temperature specific volume datum</rdfs:label>
         <skos:altLabel xml:lang="en">pVT specific volume datum</skos:altLabel>
@@ -4093,6 +4020,16 @@
     
 
 
+    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0030006 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0030006">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020001"/>
+        <rdfs:label xml:lang="en">reinforcement role</rdfs:label>
+        <skos:definition xml:lang="en">role of a &apos;PortionOfDisconnectedMatter&apos; that implies being hosted in a matrix and results in increased strength, crack resistance, toughness, or durability.</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0000000 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000000"/>
@@ -4135,21 +4072,15 @@
     
 
 
-    <!-- https://w3id.org/pmd/co/PMD_0000777 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000777"/>
-    
-
-
     <!-- https://w3id.org/pmd/co/PMD_0000833 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000833"/>
     
 
 
-    <!-- https://w3id.org/pmd/co/PMD_0000848 -->
+    <!-- https://w3id.org/pmd/co/PMD_0000845 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000848"/>
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000845"/>
     
 
 
@@ -4195,12 +4126,6 @@
     
 
 
-    <!-- https://w3id.org/pmd/co/PMD_0000949 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000949"/>
-    
-
-
     <!-- https://w3id.org/pmd/co/PMD_0000952 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000952"/>
@@ -4225,9 +4150,9 @@
     
 
 
-    <!-- https://w3id.org/pmd/co/PMD_0001044 -->
+    <!-- https://w3id.org/pmd/co/PMD_0020001 -->
 
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0001044"/>
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020001"/>
     
 
 
@@ -4240,12 +4165,6 @@
     <!-- https://w3id.org/pmd/co/PMD_0020104 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020104"/>
-    
-
-
-    <!-- https://w3id.org/pmd/co/PMD_0020131 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020131"/>
     
 
 
@@ -4273,6 +4192,12 @@
     
 
 
+    <!-- https://w3id.org/pmd/co/PMD_0020353 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020353"/>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0025001 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0025001"/>
@@ -4288,6 +4213,18 @@
     <!-- https://w3id.org/pmd/co/PMD_0050004 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0050004"/>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0050155 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0050155"/>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080029 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080029"/>
     
 
 

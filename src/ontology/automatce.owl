@@ -18,7 +18,7 @@
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="https://w3id.org/pmd/automatce.owl">
-        <owl:versionIRI rdf:resource="https://w3id.org/pmd/automatce/releases/2026-11-27/automatce.owl"/>
+        <owl:versionIRI rdf:resource="https://w3id.org/pmd/automatce/releases/2026-11-30/automatce.owl"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0473-0070"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0744-8855"/>
         <dc:contributor rdf:resource="https://orcid.org/0009-0003-1503-4422"/>
@@ -30,7 +30,7 @@
         <dc:description>Application ontology for automotive circular-economy product, material, sustainability, usage, dismantling, engineering and transactional data aligned to PMDCore and BFO 2020.</dc:description>
         <dc:license rdf:resource="https://w3id.org/pmd/automatce.owl#CC-BY-4.0"/>
         <dc:title>Automotive Circular Economy Ontology</dc:title>
-        <owl:versionInfo>2026-11-27</owl:versionInfo>
+        <owl:versionInfo>2026-11-30</owl:versionInfo>
     </owl:Ontology>
     
 
@@ -2799,6 +2799,17 @@ interpreted by or directly executed by a processing unit.</obo:IAO_0000115>
     
 
 
+    <!-- http://purl.obolibrary.org/obo/IAO_0000098 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000098">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
+        <obo:IAO_0000115 xml:lang="en">A data format specification is the information content borne by the document published defining the specification.
+Example: The ISO document specifying what encompasses an XML document; The instructions in a XSD file</obo:IAO_0000115>
+        <rdfs:label xml:lang="en">data format specification</rdfs:label>
+    </owl:Class>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/IAO_0000104 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/IAO_0000104">
@@ -3389,7 +3400,24 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000004 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000004">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000868"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000868"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <owl:disjointWith rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000005"/>
         <rdfs:comment xml:lang="en">Organic colorants (dyes) offer high color strength and brightness but may have lower thermal stability than pigments.</rdfs:comment>
         <rdfs:label xml:lang="en">organic colorant</rdfs:label>
@@ -3402,7 +3430,24 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000005 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000005">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010001"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000006"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">Inorganic colorants (pigments) are generally insoluble and provide opacity and high heat stability.</rdfs:comment>
         <rdfs:label xml:lang="en">inorganic colorant</rdfs:label>
         <skos:definition xml:lang="en">An engineered material used as an inorganic colorant in a polymer, coating, or other material system.</skos:definition>
@@ -3439,7 +3484,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000008 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000008">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
         <rdfs:comment xml:lang="en">Can be defined descriptively (Red) or metrologically (L*a*b* coordinates).</rdfs:comment>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:string; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">color</rdfs:label>
@@ -3613,45 +3658,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     
 
 
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000022 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000022">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000848"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: not specified.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Indicates ductility. Low strain at break (less than 5%) suggests brittle behavior.</rdfs:comment>
-        <rdfs:label xml:lang="en">strain at break</rdfs:label>
-        <skos:definition xml:lang="en">A mechanical property that quantifies specimen strain at rupture.</skos:definition>
-        <skos:example xml:lang="en">3% strain at break for a glass-filled polyamide.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000023 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000023">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: Pa.s.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Used in injection molding simulations to predict mold filling.</rdfs:comment>
-        <rdfs:label xml:lang="en">viscosity</rdfs:label>
-        <skos:definition xml:lang="en">An intensive quality that quantifies a fluid material&apos;s resistance to flow.</skos:definition>
-        <skos:example xml:lang="en">The melt viscosity of polypropylene at 230 degC.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000025 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000025">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000023"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: Pa.s.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Polymers are non-Newtonian; their shear viscosity decreases as shear rate increases (shear thinning).</rdfs:comment>
-        <rdfs:label xml:lang="en">shear viscosity</rdfs:label>
-        <skos:definition xml:lang="en">A viscosity that quantifies resistance to flow under shear deformation.</skos:definition>
-        <skos:example xml:lang="en">Viscosity curve data required for Moldflow simulation.</skos:example>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000026 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000026">
@@ -3669,7 +3675,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000027 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000027">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000981"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010344"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: 1/K.</rdfs:comment>
         <rdfs:comment xml:lang="en">Used to calculate dimensional change in assemblies that combine materials with different thermal expansion behavior.</rdfs:comment>
         <rdfs:label xml:lang="en">coefficient of linear thermal expansion</rdfs:label>
@@ -3677,71 +3683,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
         <skos:definition xml:lang="en">A thermal property that quantifies fractional length change per unit temperature change.</skos:definition>
         <skos:example xml:lang="en">CLTE measured parallel and normal to fiber orientation in a reinforced polymer part.</skos:example>
         <co:PMD_0050117>CLTE</co:PMD_0050117>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000028 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000028">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000777"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: J kg^-1 K^-1.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Used to calculate cooling times in injection molding.</rdfs:comment>
-        <rdfs:label xml:lang="en">specific heat capacity</rdfs:label>
-        <skos:definition xml:lang="en">A heat capacity that quantifies heat required to raise the temperature of unit mass of a substance by one temperature unit.</skos:definition>
-        <skos:example xml:lang="en">A specific heat capacity of 1700 J kg^-1 K^-1 for polypropylene.</skos:example>
-        <co:PMD_0050117>Cp</co:PMD_0050117>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000029 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000029">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000952"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: kJ/m^2.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Often measured via Charpy or Izod notched impact tests.</rdfs:comment>
-        <rdfs:label xml:lang="en">impact strength</rdfs:label>
-        <skos:definition xml:lang="en">A strength that quantifies material resistance to fracture under impact loading.</skos:definition>
-        <skos:example xml:lang="en">45 kJ/m^2 notched impact strength for a bumper material.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000030 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000030">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000949"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: MPa / GPa.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Standard metric for stiffness in plastics (ISO 178).</rdfs:comment>
-        <rdfs:label xml:lang="en">flexural modulus</rdfs:label>
-        <skos:definition xml:lang="en">A stiffness that quantifies the ratio of flexural stress to flexural strain.</skos:definition>
-        <skos:example xml:lang="en">Flexural modulus of 8500 MPa for PA66-GF30.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000031 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000031">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000952"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: MPa / GPa.</rdfs:comment>
-        <rdfs:comment xml:lang="en">Relevant for snap-fit joints in automotive interiors.</rdfs:comment>
-        <rdfs:label xml:lang="en">flexural strength</rdfs:label>
-        <skos:definition xml:lang="en">A strength that quantifies maximum stress under flexural loading before yielding or rupture.</skos:definition>
-        <skos:example xml:lang="en">250 MPa for a high-performance composite.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0000032 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0000032">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
-        <rdfs:comment xml:lang="en">Relevant for polyamides because moisture uptake changes mechanical properties.</rdfs:comment>
-        <rdfs:label xml:lang="en">humidity</rdfs:label>
-        <skos:definition xml:lang="en">An intensive quality that quantifies water vapor content in air surrounding a material.</skos:definition>
-        <skos:example xml:lang="en">50% Relative Humidity (standard conditioning atmosphere).</skos:example>
     </owl:Class>
     
 
@@ -3761,7 +3702,24 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010001 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010001">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000003"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0000003"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">This class represents the additive material itself; the context-dependent function is represented by additive role.</rdfs:comment>
         <rdfs:label xml:lang="en">additive</rdfs:label>
         <skos:definition xml:lang="en">An engineered material intentionally incorporated in a base material in a comparatively small amount to modify processing behavior, performance properties, appearance, or cost.</skos:definition>
@@ -3773,7 +3731,24 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010002 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010002">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000845"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000845"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">The corresponding realizable entity is PMD Core matrix role; this class is used for material entities considered as the continuous phase of a composite.</rdfs:comment>
         <rdfs:label xml:lang="en">matrix</rdfs:label>
         <skos:definition xml:lang="en">An engineered material that forms the continuous phase of a composite material and binds or embeds reinforcement, filler, or dispersed material constituents.</skos:definition>
@@ -4580,7 +4555,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010098 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010098">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:label xml:lang="en">year of construction</rdfs:label>
         <skos:altLabel xml:lang="en">year of construction (Baujahr)</skos:altLabel>
         <skos:definition xml:lang="en">A date value specification that records the calendar year in which a product, component, vehicle, or facility was constructed or manufactured.</skos:definition>
@@ -4592,7 +4566,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010100 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010100">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
         <rdfs:label xml:lang="en">environmental condition</rdfs:label>
         <skos:definition xml:lang="en">A quality of an environment that is relevant to material behavior, processing, testing, storage, use, or degradation.</skos:definition>
         <skos:example xml:lang="en">A conditioning atmosphere with specified temperature and relative humidity.</skos:example>
@@ -4603,7 +4577,24 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010101 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010101">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000002"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020001"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000002"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000196"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020001"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">The role borne by such a material in a composite is PMD Core filler role.</rdfs:comment>
         <rdfs:label xml:lang="en">filler</rdfs:label>
         <skos:altLabel xml:lang="en">fillers</skos:altLabel>
@@ -4728,7 +4719,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010111">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000933"/>
         <rdfs:label xml:lang="en">thermal simulation</rdfs:label>
-        <skos:altLabel xml:lang="en">thermal expansion coefficient entity</skos:altLabel>
         <skos:definition xml:lang="en">A simulation process that represents heat transfer, temperature distribution, or thermally induced material behavior.</skos:definition>
         <skos:example xml:lang="en">A cooling simulation for an injection molded component.</skos:example>
     </owl:Class>
@@ -4762,7 +4752,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010114 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010114">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000848"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0080029"/>
         <rdfs:label xml:lang="en">quasistatic strain normal</rdfs:label>
         <skos:altLabel xml:lang="en">normal parameter quasi static strain</skos:altLabel>
         <skos:definition xml:lang="en">A mechanical property or simulation output quality that represents strain normal to a reference direction under quasistatic loading.</skos:definition>
@@ -4774,7 +4764,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010115 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010115">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000848"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0080029"/>
         <rdfs:label xml:lang="en">quasistatic strain parallel</rdfs:label>
         <skos:altLabel xml:lang="en">parallel parameter quasi static strain</skos:altLabel>
         <skos:definition xml:lang="en">A mechanical property or simulation output quality that represents strain parallel to a reference direction under quasistatic loading.</skos:definition>
@@ -4821,7 +4811,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010119 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010119">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">reutilization material share</rdfs:label>
         <skos:definition xml:lang="en">A mass proportion that quantifies the share of material from rework, regrind, or scrap that is reused within the process or production system that generated it.</skos:definition>
         <skos:example xml:lang="en">The percentage of in-process regrind returned to an injection molding feedstock.</skos:example>
@@ -4843,7 +4833,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010121 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010121">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">pre-consumer material share</rdfs:label>
         <skos:altLabel xml:lang="en">pre consumer shares</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies material content originating from pre-consumer production residues, by-products, rework, or scrap.</skos:definition>
@@ -4855,7 +4845,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010122 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010122">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">post-consumer material share</rdfs:label>
         <skos:altLabel xml:lang="en">post consumer shares</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies material content originating from products or materials recovered after consumer or user service.</skos:definition>
@@ -4891,7 +4881,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010125 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010125">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">automotive material share</rdfs:label>
         <skos:altLabel xml:lang="en">automotive</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies the share of material content originating from automotive sources.</skos:definition>
@@ -4903,7 +4893,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010126 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010126">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010123"/>
         <rdfs:label xml:lang="en">non-automotive material share</rdfs:label>
         <skos:altLabel xml:lang="en">non automotive</skos:altLabel>
         <skos:definition xml:lang="en">A mass proportion that quantifies the share of material content originating from non-automotive sources.</skos:definition>
@@ -4930,17 +4920,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
         <rdfs:label xml:lang="en">primary material</rdfs:label>
         <skos:definition xml:lang="en">A material entity produced from virgin raw resources and used for the first time in a production process.</skos:definition>
         <skos:example xml:lang="en">Virgin PA66 resin produced from primary chemical feedstocks.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010129 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010129">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0040001"/>
-        <rdfs:label xml:lang="en">physical dimension</rdfs:label>
-        <skos:definition xml:lang="en">A quality that characterizes a physical extent or dimensional feature of a material entity, product, component, or geometric feature.</skos:definition>
-        <skos:example xml:lang="en">Length, width, thickness, or diameter used to characterize an automotive component.</skos:example>
     </owl:Class>
     
 
@@ -5109,7 +5088,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010163 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010163">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:label xml:lang="en">production date</rdfs:label>
         <skos:altLabel xml:lang="en">date of production</skos:altLabel>
         <skos:definition xml:lang="en">A date value specification that records when a vehicle, component, product, or material batch was produced.</skos:definition>
@@ -5646,7 +5624,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010226 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010226">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">measurement timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the time at which a measurement was made.</skos:definition>
@@ -5658,7 +5635,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010227 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010227">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">start timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the start time of a process step.</skos:definition>
@@ -5670,7 +5646,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010228 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010228">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">end timestamp</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records the end time of a process step.</skos:definition>
@@ -6237,7 +6212,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010294 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010294">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0001044"/>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:dateTime; expected unit: not specified.</rdfs:comment>
         <rdfs:label xml:lang="en">calibration time</rdfs:label>
         <skos:definition xml:lang="en">A date value specification that records when a simulation card or material model was calibrated.</skos:definition>
@@ -6246,24 +6220,12 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     
 
 
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010295 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010295">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000030"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:string; expected unit: not specified.</rdfs:comment>
-        <rdfs:label xml:lang="en">file format</rdfs:label>
-        <skos:definition xml:lang="en">An information content entity that identifies the format in which a file or simulation card is encoded.</skos:definition>
-        <skos:example xml:lang="en">A material-card file format recorded for simulation data exchange.</skos:example>
-    </owl:Class>
-    
-
-
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010296 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010296">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010306"/>
         <rdfs:label xml:lang="en">manufacturing simulation parameter</rdfs:label>
-        <skos:definition xml:lang="en">A value specification that provides an input, calibration, or output parameter for a manufacturing simulation.</skos:definition>
+        <skos:definition xml:lang="en">A value specification that provides an input or calibration value for a manufacturing simulation.</skos:definition>
         <skos:example xml:lang="en">Specific volume or viscosity data used as a manufacturing simulation parameter.</skos:example>
     </owl:Class>
     
@@ -6272,9 +6234,9 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010297 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010297">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010306"/>
         <rdfs:label xml:lang="en">structural simulation parameter</rdfs:label>
-        <skos:definition xml:lang="en">A value specification that provides an input, calibration, or output parameter for a structural simulation.</skos:definition>
+        <skos:definition xml:lang="en">A value specification that provides an input or calibration value for a structural simulation.</skos:definition>
         <skos:example xml:lang="en">Stress, strain, or temperature values used in a structural material model.</skos:example>
     </owl:Class>
     
@@ -6383,7 +6345,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010306">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
         <rdfs:label xml:lang="en">simulation parameter</rdfs:label>
-        <skos:definition xml:lang="en">A value specification that supplies an input, calibration, boundary, or output value for a simulation.</skos:definition>
+        <skos:definition xml:lang="en">A value specification that supplies an input, calibration, or boundary value for a simulation.</skos:definition>
         <skos:example xml:lang="en">A stress, strain, temperature, viscosity, or specific-volume parameter used in a material card.</skos:example>
     </owl:Class>
     
@@ -6398,18 +6360,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
         <skos:altLabel xml:lang="en">material weight</skos:altLabel>
         <skos:definition xml:lang="en">A mass quality that quantifies the amount of material in a part, batch, or composition entry.</skos:definition>
         <skos:example xml:lang="en">The mass of a polymer material fraction in a vehicle composition record.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010331 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010331">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020102"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: percent.</rdfs:comment>
-        <rdfs:label xml:lang="en">mass fraction</rdfs:label>
-        <skos:definition xml:lang="en">A mass proportion that quantifies a constituent mass relative to the total mass of the containing material, part, or product.</skos:definition>
-        <skos:example xml:lang="en">The mass fraction of glass fibers in a PA66-GF25 compound.</skos:example>
     </owl:Class>
     
 
@@ -6500,7 +6450,7 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010339 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010339">
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0050155"/>
         <rdfs:label xml:lang="en">material format</rdfs:label>
         <skos:definition xml:lang="en">A quality of a material that classifies the form in which the material is provided, handled, or processed.</skos:definition>
         <skos:example xml:lang="en">Pellets, flakes, powder, sheet, or compound recorded as a material format.</skos:example>
@@ -6584,18 +6534,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
         <rdfs:label xml:lang="en">material name</rdfs:label>
         <skos:definition xml:lang="en">An identifier that records the name used for a material in a stated organization, standard, or data exchange.</skos:definition>
         <skos:example xml:lang="en">Ultramid used as a material name in a material data record.</skos:example>
-    </owl:Class>
-    
-
-
-    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010348 -->
-
-    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010348">
-        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020131"/>
-        <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: dm3/kg.</rdfs:comment>
-        <rdfs:label xml:lang="en">specific volume</rdfs:label>
-        <skos:definition xml:lang="en">An intensive quality that quantifies volume per unit mass of a material.</skos:definition>
-        <skos:example xml:lang="en">Specific volume of a polymer melt used in pVT data for process simulation.</skos:example>
     </owl:Class>
     
 
@@ -6716,12 +6654,6 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
 
     <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010357">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
-        <rdfs:subClassOf>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
-                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010348"/>
-            </owl:Restriction>
-        </rdfs:subClassOf>
         <rdfs:comment xml:lang="en">Expected value datatype: xsd:float; expected unit: dm3/kg or cm3/g.</rdfs:comment>
         <rdfs:label xml:lang="en">pressure-volume-temperature specific volume datum</rdfs:label>
         <skos:altLabel xml:lang="en">pVT specific volume datum</skos:altLabel>
@@ -7039,6 +6971,16 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
     
 
 
+    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0030006 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0030006">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020001"/>
+        <rdfs:label xml:lang="en">reinforcement role</rdfs:label>
+        <skos:definition xml:lang="en">role of a &apos;PortionOfDisconnectedMatter&apos; that implies being hosted in a matrix and results in increased strength, crack resistance, toughness, or durability.</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0000000 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000000">
@@ -7129,7 +7071,7 @@ granularity. At these coarser levels, the individual molecules cannot be differe
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000005">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
-        <rdfs:subClassOf rdf:nodeID="genid171"/>
+        <rdfs:subClassOf rdf:nodeID="genid195"/>
         <rdfs:comment xml:lang="en">A property is a material trait in terms of the kind and magnitude of response to a specific imposed stimulus. Generally, definitions of properties are made independent of material shape and size.
 (Callister, W.D., Rethwisch, D.G., Materials Science and Engineering, Wiley, 2014)
 
@@ -7142,7 +7084,7 @@ Extensive properties that depend on the object being tested rather than on the p
         <rdfs:label xml:lang="en">material performance property</rdfs:label>
         <skos:definition xml:lang="en">a disposition of a portion of matter that is realized in a compatible process and whose realization is grounded in the portions intensive qualities</skos:definition>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid171">
+    <owl:Restriction rdf:nodeID="genid195">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
         <owl:someValuesFrom>
             <owl:Class>
@@ -7159,7 +7101,7 @@ Extensive properties that depend on the object being tested rather than on the p
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0000005"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid171"/>
+        <owl:annotatedTarget rdf:nodeID="genid195"/>
         <rdfs:comment xml:lang="en">Due to the duality of object and portion of matter this axiom can not be an equivalent class axiom.</rdfs:comment>
     </owl:Axiom>
     
@@ -7388,6 +7330,19 @@ Specific rates, e.g., tensile rate, cooling rate, etc. should be added as  subcl
         <rdfs:label xml:lang="de">Assemblierungsprozess</rdfs:label>
         <rdfs:label xml:lang="en">assembling process</rdfs:label>
         <skos:definition xml:lang="en">An assembling process is a manufacturing process that mounts or demounts components.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0000530 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000530">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000849"/>
+        <rdfs:label xml:lang="de">Biegeprüfverfahren</rdfs:label>
+        <rdfs:label xml:lang="en">bending testing process</rdfs:label>
+        <skos:definition xml:lang="en">A mechanical property analyzing process that measures the resistance of a material to bending forces, determining its flexural strength and stiffness.</skos:definition>
+        <skos:definition xml:lang="de">Ein Mechanische Eigenschaften Analyseverfahren, das den Widerstand eines Materials gegen Biegekräfte misst und seine Biegefestigkeit und Steifigkeit bestimmt.</skos:definition>
+        <skos:example xml:lang="en">Testing the flexural strength of a plastic beam to ensure it can withstand the required load in an engineering application.</skos:example>
     </owl:Class>
     
 
@@ -7947,6 +7902,24 @@ A manufacturing process is always a transformative process.</skos:definition>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:definition xml:lang="en">DEPRECATED A mechanical property is a material property which is a characteristic of material M. Mechanical property has realization in a stimulating process (in most cases, application of mechanical load), and the stimulating process is an occurent part of another process, in which an object O that is an instance of M participates.</skos:definition>
         <skos:definition xml:lang="de">DEPRECATED Eine mechanische Eigenschaft ist eine Materialeigenschaft, die eine Eigenschaft des Materials M ist. Eine mechanische Eigenschaft wird in einem stimulierenden Prozess (in den meisten Fällen durch Anwendung einer mechanischen Belastung) verwirklicht, und der stimulierende Prozess ist ein stattfindender Teil eines anderen Prozesses, an dem ein Objekt O, das eine Instanz von M ist, teilnimmt.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0000849 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0000849">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0000070"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0009006"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Mechanische Eigenschaften Analyseverfahren</rdfs:label>
+        <rdfs:label xml:lang="en">mechanical property analyzing process</rdfs:label>
+        <skos:definition xml:lang="en">An assay that evaluates the mechanical characteristics of materials, such as strength, hardness, elasticity, and tensile properties, often through tests that measure response to forces and loads.</skos:definition>
+        <skos:definition xml:lang="de">Eine Analyse, die die mechanischen Eigenschaften von Materialien bewertet, wie z.B. Festigkeit, Härte, Elastizität und Zugfestigkeit, oft durch Tests, die die Reaktion auf Kräfte und Lasten messen.</skos:definition>
     </owl:Class>
     
 
@@ -10572,6 +10545,7 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     <!-- https://w3id.org/pmd/co/PMD_0020131 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020131">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
         <rdfs:label xml:lang="en">DEPRECATED intensive quality</rdfs:label>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
         <skos:definition xml:lang="en">DEPRECATED An intensive quality is a quality that inheres in only portion of matter and thus is independent of the bearers (system-) size.</skos:definition>
@@ -11065,6 +11039,45 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     
 
 
+    <!-- https://w3id.org/pmd/co/PMD_0020260 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020260">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000777"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/CHEBI_59999"/>
+                            <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000000"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002328"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:intersectionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://purl.obolibrary.org/obo/BFO_0000001"/>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000086"/>
+                                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020133"/>
+                            </owl:Restriction>
+                        </owl:intersectionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">specific heat capacity (per mass)</rdfs:label>
+        <skos:definition xml:lang="en">heat capacity of a specific mass of a material or substance</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0020265 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020265">
@@ -11343,7 +11356,7 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
             </owl:Restriction>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020274"/>
-        <rdfs:subClassOf rdf:nodeID="genid917"/>
+        <rdfs:subClassOf rdf:nodeID="genid951"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0000009"/>
@@ -11374,7 +11387,7 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
         <skos:definition xml:lang="en">a process which has a thermodyanamic system as participant where entropy remains constant, ΔS=0</skos:definition>
         <skos:example xml:lang="en">perfectly elastic spring-mass oscillator, adiabatic expansion or compression of an ideal gas</skos:example>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid917">
+    <owl:Restriction rdf:nodeID="genid951">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
         <owl:someValuesFrom>
             <owl:Class>
@@ -11391,7 +11404,7 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0020275"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid917"/>
+        <owl:annotatedTarget rdf:nodeID="genid951"/>
         <rdfs:comment xml:lang="en">Could add a SWRL rule that the difference in entropy between the TQCs is zero</rdfs:comment>
     </owl:Axiom>
     
@@ -11401,12 +11414,12 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020276">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020274"/>
-        <rdfs:subClassOf rdf:nodeID="genid932"/>
+        <rdfs:subClassOf rdf:nodeID="genid966"/>
         <rdfs:label xml:lang="en">dissipative process</rdfs:label>
         <skos:definition xml:lang="en">a process which has a thermodyanamic system as participant where entropy increases, ΔS&gt;0</skos:definition>
         <skos:example xml:lang="en">plastic deformation of a metal, frictional sliding, Joule expansion</skos:example>
     </owl:Class>
-    <owl:Restriction rdf:nodeID="genid932">
+    <owl:Restriction rdf:nodeID="genid966">
         <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
         <owl:someValuesFrom>
             <owl:Class>
@@ -11423,7 +11436,7 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0020276"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid932"/>
+        <owl:annotatedTarget rdf:nodeID="genid966"/>
         <rdfs:comment xml:lang="en">Could add a SWRL rule that the difference in entropy between the TQCs is larger than zero</rdfs:comment>
     </owl:Axiom>
     
@@ -11669,6 +11682,16 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     
 
 
+    <!-- https://w3id.org/pmd/co/PMD_0020316 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020316">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020265"/>
+        <rdfs:label xml:lang="en">fluid mechanics property</rdfs:label>
+        <skos:definition xml:lang="en">a property that is commonly associated with the domain of fluid mechanics</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0020317 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020317">
@@ -11867,6 +11890,16 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
         </rdfs:subClassOf>
         <rdfs:label xml:lang="en">characteristic material property</rdfs:label>
         <skos:definition xml:lang="en">a property that is commonly associated with the domain of materials science and engineering</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0020339 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020339">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000015"/>
+        <rdfs:label xml:lang="en">fission</rdfs:label>
+        <skos:definition xml:lang="en">a process of separating one entity into multiple</skos:definition>
     </owl:Class>
     
 
@@ -12189,6 +12222,28 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     
 
 
+    <!-- https://w3id.org/pmd/co/PMD_0020415 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0020415">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBI_0001933"/>
+        <rdfs:subClassOf rdf:nodeID="genid1127"/>
+        <rdfs:comment>Preferably expressed in UTC using time:inXSDDateTimeStamp.</rdfs:comment>
+        <rdfs:label xml:lang="en">timepoint</rdfs:label>
+        <skos:definition xml:lang="en">a value specification of a point in time with respect to a reference time system, which defines the reference point.</skos:definition>
+    </owl:Class>
+    <owl:Restriction rdf:nodeID="genid1127">
+        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+        <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/BFO_0000203"/>
+    </owl:Restriction>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0020415"/>
+        <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+        <owl:annotatedTarget rdf:nodeID="genid1127"/>
+        <rdfs:comment>Could be equivalent class</rdfs:comment>
+    </owl:Axiom>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0023000 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0023000">
@@ -12315,6 +12370,50 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023003"/>
         <rdfs:label xml:lang="en">fluid property</rdfs:label>
         <skos:definition xml:lang="en">a &apos;property by bearer&apos; that indicates that its bearer is a fluid</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0023024 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0023024">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:unionOf rdf:parseType="Collection">
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0020113"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000053"/>
+                                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0080174"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="https://w3id.org/pmd/co/PMD_0025999"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0020113"/>
+                                    <owl:Restriction>
+                                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000053"/>
+                                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0080174"/>
+                                    </owl:Restriction>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:unionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023023"/>
+        <rdfs:label xml:lang="en">viscous fluid property</rdfs:label>
+        <skos:definition xml:lang="en">&apos;fluid property&apos; that indicates that its bearer is a viscous fluid</skos:definition>
     </owl:Class>
     
 
@@ -13260,6 +13359,104 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     
 
 
+    <!-- https://w3id.org/pmd/co/PMD_0060000 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0060000">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000849"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000000"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002328"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0060016"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>from cto:
+&apos;characteristic of&apos; some 
+    (&apos;mechanical property analyzing process&apos;
+     and (&apos;has specified input&apos; some 
+        (object
+         and (&apos;has characteristic&apos; some &apos;gauge length&apos;))))</rdfs:comment>
+        <rdfs:comment>in tto:
+&apos;realized in&apos; some 
+    (&apos;tensile testing process&apos;
+     and (&apos;has specified input&apos; some 
+        (object
+         and (&apos;has quality&apos; some &apos;original gauge length&apos;))))</rdfs:comment>
+        <rdfs:label xml:lang="en">elongation</rdfs:label>
+        <skos:definition>increase in the original gauge length at any moment during the test</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0060003 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0060003">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060000"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002328"/>
+                <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0023002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">percentage elongation</rdfs:label>
+        <skos:definition>elongation expressed as a percentage of the original gauge length</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0060004 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0060004">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060003"/>
+        <rdfs:label xml:lang="en">percentage elongation after fracture</rdfs:label>
+        <skos:definition>permanent elongation of the gauge length after fracture (L_u − L_o), expressed as a percentage of the original gauge length</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0060007 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0060007">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000033"/>
+        <rdfs:label xml:lang="en">material specification</rdfs:label>
+        <skos:definition xml:lang="en">A directive information entity that defines the composition, properties, performance criteria, and acceptable standards for a material, guiding its selection, processing, and application in a specific context.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0060014 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0060014">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0040001"/>
+        <rdfs:label xml:lang="en">gauge length</rdfs:label>
+        <skos:definition>length of the parallel portion of the test piece on which elongation is measured at any moment during the test</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0060016 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0060016">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0060014"/>
+        <rdfs:label xml:lang="en">original gauge length</rdfs:label>
+        <skos:definition>length between gauge length marks on the test piece measured at room temperature before the test</skos:definition>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0080019 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080019">
@@ -13345,6 +13542,32 @@ A statement that two ratios/fractions are equal (an equation), e.g. 2/3=4/6</rdf
     
 
 
+    <!-- https://w3id.org/pmd/co/PMD_0080039 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080039">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020313"/>
+        <rdfs:label xml:lang="en">specific heat capacity</rdfs:label>
+        <rdfs:label xml:lang="de">spezifische Wärmekapazität</rdfs:label>
+        <skos:definition xml:lang="en">Specific heat capacity is the heat capacity of a sample divided by its mass, representing the heat required to raise temperature by one unit</skos:definition>
+        <skos:definition xml:lang="de">Spezifische Wärmekapazität ist die Wärmekapazität einer Probe geteilt durch ihre Masse und repräsentiert die erforderliche Wärme, um die Temperatur um eine Einheit zu erhöhen</skos:definition>
+        <skos:example xml:lang="en">Water has a specific heat capacity of 4182 J/(kg·K), making it an effective coolant</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080045 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080045">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
+        <rdfs:label xml:lang="de">Umgebungstemperatur</rdfs:label>
+        <rdfs:label xml:lang="en">environmental temperature</rdfs:label>
+        <skos:definition xml:lang="en">Environmental temperature describes the observed temperature surrounding a tangible object, including room temperature and temperatures measured in test chambers</skos:definition>
+        <skos:definition xml:lang="de">Umgebungstemperatur ist die Eigenschaft, die die beobachtete Temperatur in der Umgebung eines betrachteten materiellen Objekts beschreibt. Dazu gehören Raumtemperatur und die in Prüfkammern gemessenen Temperaturen</skos:definition>
+        <skos:example xml:lang="en">A circuit board operates at an environmental temperature of 85 C in a high-reliability application</skos:example>
+    </owl:Class>
+    
+
+
     <!-- https://w3id.org/pmd/co/PMD_0080050 -->
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080050">
@@ -13366,6 +13589,19 @@ S=k_B ln(W)
 where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs:comment>
         <rdfs:label xml:lang="en">entropy</rdfs:label>
         <skos:definition xml:lang="en">Entropy is a measure of the disorder or randomness of a system — more precisely, the number of microscopic arrangements (microstates) consistent with the system&apos;s macroscopic state.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080079 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080079">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020353"/>
+        <rdfs:label xml:lang="de">Feuchtigkeit</rdfs:label>
+        <rdfs:label xml:lang="en">humidity</rdfs:label>
+        <skos:definition xml:lang="de">Die Luftfeuchtigkeit charakterisiert den Partialdruck der Luft, der durch den Wasserdampfgehalt entsteht, definiert als das Verhältnis von Wassermasse zu Volumen des Medium-Wasser-Gemisches</skos:definition>
+        <skos:definition xml:lang="en">Humidity characterizes air&apos;s partial pressure exerted by water vapor content, defined as the mass of water to volume of the medium-water mixture</skos:definition>
+        <skos:example xml:lang="en">A drying oven maintains relative humidity below 5 % to prevent moisture absorption in polymer samples</skos:example>
     </owl:Class>
     
 
@@ -13447,8 +13683,8 @@ where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080108">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020311"/>
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0023004"/>
-        <rdfs:subClassOf rdf:nodeID="genid1384"/>
-        <rdfs:subClassOf rdf:nodeID="genid1390"/>
+        <rdfs:subClassOf rdf:nodeID="genid1437"/>
+        <rdfs:subClassOf rdf:nodeID="genid1443"/>
         <rdfs:subClassOf>
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000052"/>
@@ -13460,7 +13696,7 @@ where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs
         <skos:definition xml:lang="en">Stress is the internal force per unit area a material experiences under external load, commonly described in tensile, compressive, or shear forms</skos:definition>
         <skos:example xml:lang="en">A cross-section of a loaded steel column bears a compressive stress of 150 MPa</skos:example>
     </owl:Class>
-    <owl:Class rdf:nodeID="genid1384">
+    <owl:Class rdf:nodeID="genid1437">
         <owl:intersectionOf rdf:parseType="Collection">
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002328"/>
@@ -13472,7 +13708,7 @@ where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs
             </owl:Restriction>
         </owl:intersectionOf>
     </owl:Class>
-    <owl:Class rdf:nodeID="genid1390">
+    <owl:Class rdf:nodeID="genid1443">
         <owl:intersectionOf rdf:parseType="Collection">
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002328"/>
@@ -13487,13 +13723,13 @@ where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0080108"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid1384"/>
+        <owl:annotatedTarget rdf:nodeID="genid1437"/>
         <rdfs:comment xml:lang="en">Mechanical view on stress</rdfs:comment>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0080108"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid1390"/>
+        <owl:annotatedTarget rdf:nodeID="genid1443"/>
         <rdfs:comment xml:lang="en">Thermodynamic view on stress</rdfs:comment>
     </owl:Axiom>
     
@@ -13503,12 +13739,12 @@ where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs
 
     <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080116">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000019"/>
-        <rdfs:subClassOf rdf:nodeID="genid1397"/>
+        <rdfs:subClassOf rdf:nodeID="genid1450"/>
         <rdfs:comment xml:lang="en">Every potential in physics is the same mathematical object — a partial derivative of energy with respect to its conjugate extensive quantity. The differences are only in which extensive quality you&apos;re considering.</rdfs:comment>
         <rdfs:label xml:lang="en">potential</rdfs:label>
         <skos:definition xml:lang="en">a partial derivative of energy with respect to its conjugate extensive quantity</skos:definition>
     </owl:Class>
-    <owl:Class rdf:nodeID="genid1397">
+    <owl:Class rdf:nodeID="genid1450">
         <owl:intersectionOf rdf:parseType="Collection">
             <owl:Restriction>
                 <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0002328"/>
@@ -13523,11 +13759,122 @@ where k_B​ is the Boltzmann constant and W is the number of microstates.</rdfs
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="https://w3id.org/pmd/co/PMD_0080116"/>
         <owl:annotatedProperty rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
-        <owl:annotatedTarget rdf:nodeID="genid1397"/>
+        <owl:annotatedTarget rdf:nodeID="genid1450"/>
         <rdfs:comment xml:lang="en">In field theories (e.g., gravity, electrostatics), the potential becomes a field ϕ(r⃗), and the force is recovered via:
 F=−∇ϕ(r⃗)F
 This is the spatial analogue: instead of asking &quot;how does energy change per unit carrier added?&quot;, you ask &quot;how does energy change per unit carrier moved in space?&quot;</rdfs:comment>
     </owl:Axiom>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080150 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080150">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020335"/>
+        <rdfs:label xml:lang="de">Zähigkeit</rdfs:label>
+        <rdfs:label xml:lang="en">toughness</rdfs:label>
+        <skos:altLabel xml:lang="de">Zähigkeit</skos:altLabel>
+        <skos:altLabel xml:lang="en">toughness</skos:altLabel>
+        <skos:definition xml:lang="en">Toughness describes the resistance of a material to fracture or crack propagation, determined by its ability to absorb mechanical energy during deformation</skos:definition>
+        <skos:definition xml:lang="de">Zähigkeit beschreibt die Widerstandsfähigkeit eines Werkstoffs gegen Bruch oder Rissausbreitung, bestimmt durch die Fähigkeit zur Absorption von mechanischer Energie bei Verformung</skos:definition>
+        <skos:example xml:lang="en">High-toughness tool steel absorbs 80 J before fracture in a Charpy V-notch test at room temperature</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080152 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080152">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0080150"/>
+        <rdfs:label xml:lang="de">Schlagzähigkeit</rdfs:label>
+        <rdfs:label xml:lang="en">impact strength</rdfs:label>
+        <skos:altLabel xml:lang="de">Schlagfestigkeit</skos:altLabel>
+        <skos:altLabel xml:lang="de">Schlagzähigkeit</skos:altLabel>
+        <skos:altLabel xml:lang="en">impact strength</skos:altLabel>
+        <skos:altLabel xml:lang="en">mpact strength</skos:altLabel>
+        <skos:definition xml:lang="en">Impact strength is the ability of a material to absorb energy and plastically deform without fracturing under dynamic load</skos:definition>
+        <skos:definition xml:lang="de">Schlagzähigkeit bezeichnet die Fähigkeit eines Materials, Energie zu absorbieren und bei Anwendung einer dynamischen Last plastisch zu verformen, ohne dass es bricht</skos:definition>
+        <skos:example xml:lang="en">A Charpy impact test on notched steel gives an impact strength of 120 J, indicating good toughness</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080156 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080156">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000017"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000952"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000596"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/BFO_0000054"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0020339"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="en">flexural strength</rdfs:label>
+        <skos:definition xml:lang="en">Flexural strength indicates a material&apos;s ability to resist deformation under flexural load</skos:definition>
+        <skos:example xml:lang="en">A ceramic bending bar fractures at a flexural strength of 350 MPa in a three-point bend test</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080168 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080168">
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="https://w3id.org/pmd/co/PMD_0000618"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0009007"/>
+                        <owl:someValuesFrom rdf:resource="https://w3id.org/pmd/co/PMD_0000530"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:label xml:lang="de">Biegemodul</rdfs:label>
+        <rdfs:label xml:lang="en">flexural modulus</rdfs:label>
+        <skos:altLabel xml:lang="en">bending modulus</skos:altLabel>
+        <skos:definition xml:lang="en">Flexural modulus is a stiffness quality of a material that specifies the ratio of stress to strain in the elastic region of a bending test, representing resistance to elastic deformation under flexural load</skos:definition>
+        <skos:example xml:lang="en">Flexural modulus of a glass-fibre reinforced polyamide measured as 9.5 GPa under ISO 178 three-point bending test conditions.</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080174 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080174">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0020316"/>
+        <rdfs:label xml:lang="de">Viskosität</rdfs:label>
+        <rdfs:label xml:lang="en">viscosity</rdfs:label>
+        <skos:altLabel xml:lang="de">Viskosität</skos:altLabel>
+        <skos:altLabel xml:lang="en">viscosity</skos:altLabel>
+        <skos:definition xml:lang="en">Viscosity measures a fluid&apos;s resistance to flow</skos:definition>
+        <skos:definition xml:lang="de">Viskosität misst den Widerstand eines Fluids gegen den Fluss</skos:definition>
+        <skos:example xml:lang="en">Honey at 25 C has a viscosity of about 10 Pa·s, flowing slowly under gravity</skos:example>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/co/PMD_0080176 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/co/PMD_0080176">
+        <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0080174"/>
+        <rdfs:label xml:lang="de">Scherviskosität</rdfs:label>
+        <rdfs:label xml:lang="en">shear viscosity</rdfs:label>
+        <skos:altLabel xml:lang="de">Scherviskosität</skos:altLabel>
+        <skos:altLabel xml:lang="en">shear viscosity</skos:altLabel>
+        <skos:definition xml:lang="de">Scherviskosität misst den Widerstand eines Fluids gegen Scherfluss</skos:definition>
+        <skos:definition xml:lang="en">Shear viscosity measures a fluid&apos;s resistance to shear flow</skos:definition>
+        <skos:example xml:lang="en">The shear viscosity of glycerol at 25 C is about 1.5 Pa·s, much higher than water</skos:example>
+    </owl:Class>
     
 
 

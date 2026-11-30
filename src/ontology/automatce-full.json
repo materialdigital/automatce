@@ -37,9 +37,9 @@
         "val" : "Automotive Circular Economy Ontology"
       }, {
         "pred" : "http://www.w3.org/2002/07/owl#versionInfo",
-        "val" : "2026-11-27"
+        "val" : "2026-11-30"
       } ],
-      "version" : "https://w3id.org/pmd/automatce/releases/2026-11-27/automatce-full.json"
+      "version" : "https://w3id.org/pmd/automatce/releases/2026-11-30/automatce-full.json"
     },
     "nodes" : [ {
       "id" : "http://purl.obolibrary.org/obo/BFO_0000001",
@@ -947,6 +947,15 @@
         }
       }
     }, {
+      "id" : "http://purl.obolibrary.org/obo/IAO_0000098",
+      "lbl" : "data format specification",
+      "type" : "CLASS",
+      "meta" : {
+        "definition" : {
+          "val" : "A data format specification is the information content borne by the document published defining the specification.\nExample: The ISO document specifying what encompasses an XML document; The instructions in a XSD file"
+        }
+      }
+    }, {
       "id" : "http://purl.obolibrary.org/obo/IAO_0000104",
       "lbl" : "plan specification",
       "type" : "CLASS",
@@ -1459,48 +1468,6 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000022",
-      "lbl" : "strain at break",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: not specified.", "Indicates ductility. Low strain at break (less than 5%) suggests brittle behavior." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mechanical property that quantifies specimen strain at rupture."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "3% strain at break for a glass-filled polyamide."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000023",
-      "lbl" : "viscosity",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: Pa.s.", "Used in injection molding simulations to predict mold filling." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "An intensive quality that quantifies a fluid material's resistance to flow."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "The melt viscosity of polypropylene at 230 degC."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000025",
-      "lbl" : "shear viscosity",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: Pa.s.", "Polymers are non-Newtonian; their shear viscosity decreases as shear rate increases (shear thinning)." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A viscosity that quantifies resistance to flow under shear deformation."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "Viscosity curve data required for Moldflow simulation."
-        } ]
-      }
-    }, {
       "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000026",
       "lbl" : "glass transition temperature",
       "type" : "CLASS",
@@ -1535,79 +1502,6 @@
         }, {
           "pred" : "https://w3id.org/pmd/co/PMD_0050117",
           "val" : "CLTE"
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000028",
-      "lbl" : "specific heat capacity",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: J kg^-1 K^-1.", "Used to calculate cooling times in injection molding." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A heat capacity that quantifies heat required to raise the temperature of unit mass of a substance by one temperature unit."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "A specific heat capacity of 1700 J kg^-1 K^-1 for polypropylene."
-        }, {
-          "pred" : "https://w3id.org/pmd/co/PMD_0050117",
-          "val" : "Cp"
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000029",
-      "lbl" : "impact strength",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: kJ/m^2.", "Often measured via Charpy or Izod notched impact tests." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A strength that quantifies material resistance to fracture under impact loading."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "45 kJ/m^2 notched impact strength for a bumper material."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000030",
-      "lbl" : "flexural modulus",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: MPa / GPa.", "Standard metric for stiffness in plastics (ISO 178)." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A stiffness that quantifies the ratio of flexural stress to flexural strain."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "Flexural modulus of 8500 MPa for PA66-GF30."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000031",
-      "lbl" : "flexural strength",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: MPa / GPa.", "Relevant for snap-fit joints in automotive interiors." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A strength that quantifies maximum stress under flexural loading before yielding or rupture."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "250 MPa for a high-performance composite."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000032",
-      "lbl" : "humidity",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Relevant for polyamides because moisture uptake changes mechanical properties." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "An intensive quality that quantifies water vapor content in air surrounding a material."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "50% Relative Humidity (standard conditioning atmosphere)."
         } ]
       }
     }, {
@@ -2873,9 +2767,6 @@
       "type" : "CLASS",
       "meta" : {
         "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
-          "val" : "thermal expansion coefficient entity"
-        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A simulation process that represents heat transfer, temperature distribution, or thermally induced material behavior."
         }, {
@@ -3138,19 +3029,6 @@
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "Virgin PA66 resin produced from primary chemical feedstocks."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010129",
-      "lbl" : "physical dimension",
-      "type" : "CLASS",
-      "meta" : {
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A quality that characterizes a physical extent or dimensional feature of a material entity, product, component, or geometric feature."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "Length, width, thickness, or diameter used to characterize an automotive component."
         } ]
       }
     }, {
@@ -4773,27 +4651,13 @@
         } ]
       }
     }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010295",
-      "lbl" : "file format",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:string; expected unit: not specified." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "An information content entity that identifies the format in which a file or simulation card is encoded."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "A material-card file format recorded for simulation data exchange."
-        } ]
-      }
-    }, {
       "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010296",
       "lbl" : "manufacturing simulation parameter",
       "type" : "CLASS",
       "meta" : {
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A value specification that provides an input, calibration, or output parameter for a manufacturing simulation."
+          "val" : "A value specification that provides an input or calibration value for a manufacturing simulation."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "Specific volume or viscosity data used as a manufacturing simulation parameter."
@@ -4806,7 +4670,7 @@
       "meta" : {
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A value specification that provides an input, calibration, or output parameter for a structural simulation."
+          "val" : "A value specification that provides an input or calibration value for a structural simulation."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "Stress, strain, or temperature values used in a structural material model."
@@ -4943,7 +4807,7 @@
       "meta" : {
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A value specification that supplies an input, calibration, boundary, or output value for a simulation."
+          "val" : "A value specification that supplies an input, calibration, or boundary value for a simulation."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "A stress, strain, temperature, viscosity, or specific-volume parameter used in a material card."
@@ -4964,20 +4828,6 @@
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "The mass of a polymer material fraction in a vehicle composition record."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010331",
-      "lbl" : "mass fraction",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: percent." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "A mass proportion that quantifies a constituent mass relative to the total mass of the containing material, part, or product."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "The mass fraction of glass fibers in a PA66-GF25 compound."
         } ]
       }
     }, {
@@ -5194,20 +5044,6 @@
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "Ultramid used as a material name in a material data record."
-        } ]
-      }
-    }, {
-      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010348",
-      "lbl" : "specific volume",
-      "type" : "CLASS",
-      "meta" : {
-        "comments" : [ "Expected value datatype: xsd:float; expected unit: dm3/kg." ],
-        "basicPropertyValues" : [ {
-          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
-          "val" : "An intensive quality that quantifies volume per unit mass of a material."
-        }, {
-          "pred" : "http://www.w3.org/2004/02/skos/core#example",
-          "val" : "Specific volume of a polymer melt used in pVT data for process simulation."
         } ]
       }
     }, {
@@ -5718,6 +5554,16 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0030006",
+      "lbl" : "reinforcement role",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "role of a 'PortionOfDisconnectedMatter' that implies being hosted in a matrix and results in increased strength, crack resistance, toughness, or durability."
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/pmd/co/PMD_0000000",
       "lbl" : "material",
       "type" : "CLASS",
@@ -5913,6 +5759,22 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "An assembling process is a manufacturing process that mounts or demounts components."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0000530",
+      "lbl" : "bending testing process",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A mechanical property analyzing process that measures the resistance of a material to bending forces, determining its flexural strength and stiffness."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Ein Mechanische Eigenschaften Analyseverfahren, das den Widerstand eines Materials gegen Biegekräfte misst und seine Biegefestigkeit und Steifigkeit bestimmt."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Testing the flexural strength of a plastic beam to ensure it can withstand the required load in an engineering application."
         } ]
       }
     }, {
@@ -6237,6 +6099,19 @@
           "val" : "DEPRECATED Eine mechanische Eigenschaft ist eine Materialeigenschaft, die eine Eigenschaft des Materials M ist. Eine mechanische Eigenschaft wird in einem stimulierenden Prozess (in den meisten Fällen durch Anwendung einer mechanischen Belastung) verwirklicht, und der stimulierende Prozess ist ein stattfindender Teil eines anderen Prozesses, an dem ein Objekt O, das eine Instanz von M ist, teilnimmt."
         } ],
         "deprecated" : true
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0000849",
+      "lbl" : "mechanical property analyzing process",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "An assay that evaluates the mechanical characteristics of materials, such as strength, hardness, elasticity, and tensile properties, often through tests that measure response to forces and loads."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Eine Analyse, die die mechanischen Eigenschaften von Materialien bewertet, wie z.B. Festigkeit, Härte, Elastizität und Zugfestigkeit, oft durch Tests, die die Reaktion auf Kräfte und Lasten messen."
+        } ]
       }
     }, {
       "id" : "https://w3id.org/pmd/co/PMD_0000851",
@@ -7864,6 +7739,16 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0020260",
+      "lbl" : "specific heat capacity (per mass)",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "heat capacity of a specific mass of a material or substance"
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/pmd/co/PMD_0020265",
       "lbl" : "property",
       "type" : "CLASS",
@@ -8133,6 +8018,16 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0020316",
+      "lbl" : "fluid mechanics property",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "a property that is commonly associated with the domain of fluid mechanics"
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/pmd/co/PMD_0020317",
       "lbl" : "an objects property",
       "type" : "CLASS",
@@ -8190,6 +8085,16 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "a property that is commonly associated with the domain of materials science and engineering"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0020339",
+      "lbl" : "fission",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "a process of separating one entity into multiple"
         } ]
       }
     }, {
@@ -8286,6 +8191,17 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0020415",
+      "lbl" : "timepoint",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "Preferably expressed in UTC using time:inXSDDateTimeStamp." ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "a value specification of a point in time with respect to a reference time system, which defines the reference point."
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/pmd/co/PMD_0023000",
       "lbl" : "fundamental quality of system",
       "type" : "CLASS",
@@ -8356,6 +8272,16 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "a 'property by bearer' that indicates that its bearer is a fluid"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0023024",
+      "lbl" : "viscous fluid property",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "'fluid property' that indicates that its bearer is a viscous fluid"
         } ]
       }
     }, {
@@ -8682,6 +8608,67 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0060000",
+      "lbl" : "elongation",
+      "type" : "CLASS",
+      "meta" : {
+        "comments" : [ "from cto:\n'characteristic of' some \n    ('mechanical property analyzing process'\n     and ('has specified input' some \n        (object\n         and ('has characteristic' some 'gauge length'))))", "in tto:\n'realized in' some \n    ('tensile testing process'\n     and ('has specified input' some \n        (object\n         and ('has quality' some 'original gauge length'))))" ],
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "increase in the original gauge length at any moment during the test"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0060003",
+      "lbl" : "percentage elongation",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "elongation expressed as a percentage of the original gauge length"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0060004",
+      "lbl" : "percentage elongation after fracture",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "permanent elongation of the gauge length after fracture (L_u − L_o), expressed as a percentage of the original gauge length"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0060007",
+      "lbl" : "material specification",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A directive information entity that defines the composition, properties, performance criteria, and acceptable standards for a material, guiding its selection, processing, and application in a specific context."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0060014",
+      "lbl" : "gauge length",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "length of the parallel portion of the test piece on which elongation is measured at any moment during the test"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0060016",
+      "lbl" : "original gauge length",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "length between gauge length marks on the test piece measured at room temperature before the test"
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/pmd/co/PMD_0080019",
       "lbl" : "area",
       "type" : "CLASS",
@@ -8746,6 +8733,38 @@
         } ]
       }
     }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080039",
+      "lbl" : "spezifische Wärmekapazität",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Specific heat capacity is the heat capacity of a sample divided by its mass, representing the heat required to raise temperature by one unit"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Spezifische Wärmekapazität ist die Wärmekapazität einer Probe geteilt durch ihre Masse und repräsentiert die erforderliche Wärme, um die Temperatur um eine Einheit zu erhöhen"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Water has a specific heat capacity of 4182 J/(kg·K), making it an effective coolant"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080045",
+      "lbl" : "environmental temperature",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Environmental temperature describes the observed temperature surrounding a tangible object, including room temperature and temperatures measured in test chambers"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Umgebungstemperatur ist die Eigenschaft, die die beobachtete Temperatur in der Umgebung eines betrachteten materiellen Objekts beschreibt. Dazu gehören Raumtemperatur und die in Prüfkammern gemessenen Temperaturen"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "A circuit board operates at an environmental temperature of 85 C in a high-reliability application"
+        } ]
+      }
+    }, {
       "id" : "https://w3id.org/pmd/co/PMD_0080050",
       "lbl" : "entropy",
       "type" : "CLASS",
@@ -8754,6 +8773,22 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "Entropy is a measure of the disorder or randomness of a system — more precisely, the number of microscopic arrangements (microstates) consistent with the system's macroscopic state."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080079",
+      "lbl" : "humidity",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Die Luftfeuchtigkeit charakterisiert den Partialdruck der Luft, der durch den Wasserdampfgehalt entsteht, definiert als das Verhältnis von Wassermasse zu Volumen des Medium-Wasser-Gemisches"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Humidity characterizes air's partial pressure exerted by water vapor content, defined as the mass of water to volume of the medium-water mixture"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "A drying oven maintains relative humidity below 5 % to prevent moisture absorption in polymer samples"
         } ]
       }
     }, {
@@ -8794,6 +8829,129 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "a partial derivative of energy with respect to its conjugate extensive quantity"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080150",
+      "lbl" : "toughness",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "Zähigkeit"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "toughness"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Toughness describes the resistance of a material to fracture or crack propagation, determined by its ability to absorb mechanical energy during deformation"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Zähigkeit beschreibt die Widerstandsfähigkeit eines Werkstoffs gegen Bruch oder Rissausbreitung, bestimmt durch die Fähigkeit zur Absorption von mechanischer Energie bei Verformung"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "High-toughness tool steel absorbs 80 J before fracture in a Charpy V-notch test at room temperature"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080152",
+      "lbl" : "impact strength",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "Schlagfestigkeit"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "Schlagzähigkeit"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "impact strength"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "mpact strength"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Impact strength is the ability of a material to absorb energy and plastically deform without fracturing under dynamic load"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Schlagzähigkeit bezeichnet die Fähigkeit eines Materials, Energie zu absorbieren und bei Anwendung einer dynamischen Last plastisch zu verformen, ohne dass es bricht"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "A Charpy impact test on notched steel gives an impact strength of 120 J, indicating good toughness"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080156",
+      "lbl" : "flexural strength",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Flexural strength indicates a material's ability to resist deformation under flexural load"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "A ceramic bending bar fractures at a flexural strength of 350 MPa in a three-point bend test"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080168",
+      "lbl" : "flexural modulus",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "bending modulus"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Flexural modulus is a stiffness quality of a material that specifies the ratio of stress to strain in the elastic region of a bending test, representing resistance to elastic deformation under flexural load"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Flexural modulus of a glass-fibre reinforced polyamide measured as 9.5 GPa under ISO 178 three-point bending test conditions."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080174",
+      "lbl" : "viscosity",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "Viskosität"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "viscosity"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Viscosity measures a fluid's resistance to flow"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Viskosität misst den Widerstand eines Fluids gegen den Fluss"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Honey at 25 C has a viscosity of about 10 Pa·s, flowing slowly under gravity"
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/co/PMD_0080176",
+      "lbl" : "shear viscosity",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "Scherviskosität"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "shear viscosity"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Scherviskosität misst den Widerstand eines Fluids gegen Scherfluss"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "Shear viscosity measures a fluid's resistance to shear flow"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "The shear viscosity of glycerol at 25 C is about 1.5 Pa·s, much higher than water"
         } ]
       }
     }, {
@@ -12967,6 +13125,10 @@
       "pred" : "http://purl.obolibrary.org/obo/IAO_0000136",
       "obj" : "http://purl.obolibrary.org/obo/BFO_0000017"
     }, {
+      "sub" : "http://purl.obolibrary.org/obo/IAO_0000098",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000033"
+    }, {
       "sub" : "http://purl.obolibrary.org/obo/IAO_0000104",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000033"
@@ -13157,9 +13319,17 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000868"
     }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000004",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000196",
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000006"
+    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000005",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000002"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010001"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000005",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000196",
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000006"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000006",
       "pred" : "is_a",
@@ -13171,7 +13341,7 @@
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000008",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020131"
+      "obj" : "https://w3id.org/pmd/co/PMD_0020353"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000009",
       "pred" : "is_a",
@@ -13225,45 +13395,13 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0020000"
     }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000022",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000848"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000023",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020131"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000025",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000023"
-    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000026",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000882"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000027",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000981"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000028",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000777"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000029",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000952"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000030",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000949"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000031",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000952"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000032",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020131"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010344"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010000",
       "pred" : "is_a",
@@ -13273,9 +13411,17 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000002"
     }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010001",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000196",
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000003"
+    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010002",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000002"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010002",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000196",
+      "obj" : "https://w3id.org/pmd/co/PMD_0000845"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010004",
       "pred" : "is_a",
@@ -13545,17 +13691,17 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/BFO_0000202"
     }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010098",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0001044"
-    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010100",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/BFO_0000019"
+      "obj" : "https://w3id.org/pmd/co/PMD_0020353"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010101",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000002"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010101",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000196",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020001"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010102",
       "pred" : "is_a",
@@ -13607,11 +13753,11 @@
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010114",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000848"
+      "obj" : "https://w3id.org/pmd/co/PMD_0080029"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010115",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0000848"
+      "obj" : "https://w3id.org/pmd/co/PMD_0080029"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010116",
       "pred" : "is_a",
@@ -13627,7 +13773,7 @@
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010119",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020102"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010123"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010120",
       "pred" : "is_a",
@@ -13635,11 +13781,11 @@
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010121",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020102"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010123"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010122",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020102"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010123"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010123",
       "pred" : "is_a",
@@ -13651,11 +13797,11 @@
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010125",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020102"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010123"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010126",
       "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020102"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010123"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010127",
       "pred" : "is_a",
@@ -13664,10 +13810,6 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010128",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000000"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010129",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0040001"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010131",
       "pred" : "is_a",
@@ -13724,10 +13866,6 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010162",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0000835"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010163",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0001044"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010164",
       "pred" : "is_a",
@@ -13908,18 +14046,6 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010225",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010226",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0001044"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010227",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0001044"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010228",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0001044"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010229",
       "pred" : "is_a",
@@ -14109,21 +14235,13 @@
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000010"
     }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010294",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0001044"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010295",
-      "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/IAO_0000030"
-    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010296",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/OBI_0001933"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010306"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010297",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/OBI_0001933"
+      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010306"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010298",
       "pred" : "is_a",
@@ -14165,10 +14283,6 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020133"
     }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010331",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020102"
-    }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010332",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000000"
@@ -14199,7 +14313,7 @@
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010339",
       "pred" : "is_a",
-      "obj" : "http://purl.obolibrary.org/obo/BFO_0000019"
+      "obj" : "https://w3id.org/pmd/co/PMD_0050155"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010340",
       "pred" : "is_a",
@@ -14228,10 +14342,6 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010347",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0020000"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010348",
-      "pred" : "is_a",
-      "obj" : "https://w3id.org/pmd/co/PMD_0020131"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010349",
       "pred" : "is_a",
@@ -14276,10 +14386,6 @@
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010357",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/OBI_0001933"
-    }, {
-      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010357",
-      "pred" : "http://purl.obolibrary.org/obo/IAO_0000136",
-      "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010348"
     }, {
       "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010358",
       "pred" : "is_a",
@@ -14389,6 +14495,10 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/automatce/AUTOMATCE_0030003"
     }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0030006",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020001"
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0000000",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000001",
@@ -14466,6 +14576,10 @@
       "sub" : "https://w3id.org/pmd/co/PMD_0000524",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0000833"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0000530",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0000849"
     }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0000538",
       "pred" : "is_a",
@@ -14596,6 +14710,14 @@
       "sub" : "https://w3id.org/pmd/co/PMD_0000845",
       "pred" : "http://purl.obolibrary.org/obo/RO_0000081",
       "obj" : "https://w3id.org/pmd/co/PMD_0000000"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0000849",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/OBI_0000070"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0000849",
+      "pred" : "http://purl.obolibrary.org/obo/RO_0009006",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020311"
     }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0000851",
       "pred" : "is_a",
@@ -15099,6 +15221,10 @@
       "pred" : "http://purl.obolibrary.org/obo/RO_0000053",
       "obj" : "https://w3id.org/pmd/co/PMD_0020313"
     }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0020131",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020353"
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0020133",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0023000"
@@ -15215,6 +15341,10 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020265"
     }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0020260",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0000777"
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0020265",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/BFO_0000020"
@@ -15327,6 +15457,10 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020265"
     }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0020316",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020265"
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0020317",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0023003"
@@ -15356,6 +15490,10 @@
       "sub" : "https://w3id.org/pmd/co/PMD_0020335",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020265"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0020339",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000015"
     }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0020352",
       "pred" : "is_a",
@@ -15393,6 +15531,20 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0080029"
     }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0020415",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/OBI_0001933"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0020415",
+      "pred" : "http://purl.obolibrary.org/obo/IAO_0000136",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000203",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#comment",
+          "val" : "Could be equivalent class"
+        } ]
+      }
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0023000",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/BFO_0000019"
@@ -15424,6 +15576,10 @@
       "sub" : "https://w3id.org/pmd/co/PMD_0023023",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0023003"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0023024",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0023023"
     }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0023026",
       "pred" : "is_a",
@@ -15561,6 +15717,54 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020353"
     }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060000",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000017"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060000",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020311"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060000",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0023004"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060000",
+      "pred" : "http://purl.obolibrary.org/obo/BFO_0000054",
+      "obj" : "https://w3id.org/pmd/co/PMD_0000849"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060000",
+      "pred" : "http://purl.obolibrary.org/obo/RO_0000052",
+      "obj" : "https://w3id.org/pmd/co/PMD_0000000"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060000",
+      "pred" : "http://purl.obolibrary.org/obo/RO_0002328",
+      "obj" : "https://w3id.org/pmd/co/PMD_0060016"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060003",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0060000"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060003",
+      "pred" : "http://purl.obolibrary.org/obo/RO_0002328",
+      "obj" : "https://w3id.org/pmd/co/PMD_0023002"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060004",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0060003"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060007",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/IAO_0000033"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060014",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0040001"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0060016",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0060014"
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0080019",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020132"
@@ -15581,6 +15785,18 @@
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0080029"
     }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080039",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020313"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080045",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020353"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080079",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020353"
+    }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0080101",
       "pred" : "is_a",
       "obj" : "https://w3id.org/pmd/co/PMD_0020101"
@@ -15600,6 +15816,26 @@
       "sub" : "https://w3id.org/pmd/co/PMD_0080116",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/BFO_0000019"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080150",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020335"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080152",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0080150"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080156",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000017"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080174",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0020316"
+    }, {
+      "sub" : "https://w3id.org/pmd/co/PMD_0080176",
+      "pred" : "is_a",
+      "obj" : "https://w3id.org/pmd/co/PMD_0080174"
     }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0080204",
       "pred" : "is_a",
@@ -17097,6 +17333,41 @@
       "restrictions" : [ {
         "propertyId" : "http://purl.obolibrary.org/obo/OBI_0000299",
         "fillerId" : "http://purl.obolibrary.org/obo/IAO_0020000"
+      } ]
+    }, {
+      "definedClassId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000004",
+      "genusIds" : [ "https://w3id.org/pmd/co/PMD_0000868" ],
+      "restrictions" : [ {
+        "propertyId" : "http://purl.obolibrary.org/obo/BFO_0000196",
+        "fillerId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000006"
+      } ]
+    }, {
+      "definedClassId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000005",
+      "genusIds" : [ "https://w3id.org/pmd/co/PMD_0000002" ],
+      "restrictions" : [ {
+        "propertyId" : "http://purl.obolibrary.org/obo/BFO_0000196",
+        "fillerId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000006"
+      } ]
+    }, {
+      "definedClassId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010001",
+      "genusIds" : [ "https://w3id.org/pmd/co/PMD_0000002" ],
+      "restrictions" : [ {
+        "propertyId" : "http://purl.obolibrary.org/obo/BFO_0000196",
+        "fillerId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0000003"
+      } ]
+    }, {
+      "definedClassId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010002",
+      "genusIds" : [ "https://w3id.org/pmd/co/PMD_0000002" ],
+      "restrictions" : [ {
+        "propertyId" : "http://purl.obolibrary.org/obo/BFO_0000196",
+        "fillerId" : "https://w3id.org/pmd/co/PMD_0000845"
+      } ]
+    }, {
+      "definedClassId" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010101",
+      "genusIds" : [ "https://w3id.org/pmd/co/PMD_0000002" ],
+      "restrictions" : [ {
+        "propertyId" : "http://purl.obolibrary.org/obo/BFO_0000196",
+        "fillerId" : "https://w3id.org/pmd/co/PMD_0020001"
       } ]
     }, {
       "definedClassId" : "https://w3id.org/pmd/co/PMD_0000002",
